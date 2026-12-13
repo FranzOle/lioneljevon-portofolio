@@ -311,35 +311,37 @@ const PROJECTS_DATA = [
   },
   {
     id: "clothesrent",
-    title: "ClothesRent — Fashion Rental POS",
+    title: "ClothesRent — Costume & Fashion Rental App",
     category: "mobile",
     categoryLabel: { id: "Aplikasi Mobile", en: "Mobile Application" },
     context: "business",
-    contextLabel: { id: "Mobile POS", en: "Mobile POS" },
+    contextLabel: { id: "Sistem Persewaan", en: "Rental System" },
     award: null,
     status: null,
-    tech: ["Flutter (Dart)", "SQLite", "Local DB", "Mobile POS"],
-    tags: ["Mobile", "Flutter", "Dart", "SQLite", "POS", "Business"],
+    tech: ["Kotlin (Android)", "Retrofit", "Laravel (REST API)", "Laravel Sanctum", "MySQL"],
+    tags: ["Mobile", "Android", "Kotlin", "Retrofit", "Laravel", "REST API", "Business"],
     summary: {
-      id: "Aplikasi mobile kasir dan pencatatan sewa pakaian/kostum dengan kalkulasi denda keterlambatan.",
-      en: "Mobile POS and rental tracker for fashion boutiques with automated late-return fee calculations."
+      id: "Aplikasi Android persewaan pakaian dan kostum dengan peran admin dan pelanggan, ditenagai REST API Laravel.",
+      en: "Android costume and fashion rental app with admin and customer roles, powered by a Laravel REST API."
     },
     description: {
-      id: "Aplikasi mobile berbasis Flutter (Dart) yang dirancang untuk butik persewaan baju pesta dan kostum. Mengotomatisasi pengecekan ketersediaan busana berdasarkan tanggal pemakaian, pendataan deposit jaminan, dan penghitungan denda sewa harian menggunakan basis data lokal SQLite.",
-      en: "Mobile POS app crafted with Flutter (Dart) tailored for party gown and costume rental boutiques. Automates wardrobe availability checks across rental dates, deposit logging, and daily overdue fee calculations using local SQLite storage."
+      id: "ClothesRent adalah sistem informasi persewaan pakaian dan busana. Aplikasi Android native ditulis dengan Kotlin dan berkomunikasi lewat Retrofit ke backend REST API Laravel dengan autentikasi Sanctum. Pelanggan dapat menelusuri kostum per kategori, melihat detail, memesan, dan membuka nota pesanan, sementara admin menambah kategori dan kostum serta memantau pesanan.",
+      en: "ClothesRent is an information system for clothing and costume rental. The native Android app is written in Kotlin and talks through Retrofit to a Laravel REST API backend with Sanctum authentication. Customers can browse costumes by category, view details, place orders, and open order receipts, while admins add categories and costumes and track orders."
     },
     keyFeatures: {
       id: [
-        "Kalender ketersediaan busana untuk mencegah double-booking pakaian",
-        "Penghitungan denda otomatis per hari saat terjadi keterlambatan",
-        "Pencatatan uang jaminan / deposit serta kondisi pakaian saat kembali",
-        "Penyimpanan lokal cepat dan reliabel berbasis SQLite"
+        "Peran admin dan pelanggan dengan alur login, registrasi, dan lupa kata sandi",
+        "Katalog kostum per kategori dengan halaman detail",
+        "Pemesanan, detail pesanan, dan nota sewa",
+        "Admin dapat menambah kategori dan kostum beserta unggah foto",
+        "Profil pengguna dengan ubah data dan unggah foto, dilayani REST API Laravel"
       ],
       en: [
-        "Outfit availability calendar preventing overlapping bookings",
-        "Automated daily penalty calculator for late returns",
-        "Security deposit management and garment inspection checklist",
-        "Fast and reliable offline persistence powered by SQLite"
+        "Admin and customer roles with login, registration, and forgot-password flows",
+        "Costume catalog by category with detail pages",
+        "Ordering, order details, and rental receipts",
+        "Admins can add categories and costumes with photo uploads",
+        "User profile with editable data and photo upload, served by a Laravel REST API"
       ]
     },
     github: "https://github.com/lioneljevoon12/ClothesRent",
@@ -566,7 +568,7 @@ const PROJECTS_DATA = [
     },
     github: "https://github.com/lioneljevoon12/IKnowNotes",
     demo: null,
-    image: "assets/img/portfolio/portfolio-2.webp"
+    image: "assets/img/portfolio/iknownotes.webp"
   },
   {
     id: "ping-game",
@@ -757,7 +759,7 @@ const PROJECTS_DATA = [
     },
     github: null,
     demo: null,
-    image: "assets/img/portfolio/portfolio-10.webp"
+    image: "assets/img/portfolio/warrantiq.webp"
   },
   {
     id: "hoppy-jumpers",
