@@ -18,14 +18,14 @@ const EXPERIENCE_DATA = {
       company: "CV Hexa Integra Mandiri IT Workshop, Sidoarjo",
       bullets: {
         id: [
-          "Mengembangkan sistem informasi pergudangan terpadu (Goodang) lengkap dengan fitur asisten cerdas AI Chatbot.",
-          "Mengembangkan modul frontend berbasis Vue.js (JavaScript), arsitektur backend REST API dengan Laravel (PHP), serta aplikasi mobile pendukung dengan Flutter (Dart).",
-          "Memanfaatkan Git dan GitHub untuk version control, pull request review, serta berkolaborasi aktif merespons kebutuhan klien."
+          "Mengembangkan sistem informasi pergudangan Goodang, lengkap dengan asisten AI chatbot.",
+          "Membuat modul frontend dengan Vue.js (JavaScript), REST API dengan Laravel (PHP), dan aplikasi mobile pendamping dengan Flutter (Dart).",
+          "Memakai Git dan GitHub untuk version control dan review pull request, serta bekerja sama dengan tim untuk memenuhi kebutuhan klien."
         ],
         en: [
-          "Developed an enterprise warehouse information system (Goodang) augmented with an intelligent AI Chatbot assistant.",
-          "Built interactive frontend modules with Vue.js (JavaScript), robust REST APIs with Laravel (PHP), and companion mobile apps with Flutter (Dart).",
-          "Leveraged Git and GitHub for team version control, pull request reviews, and agile collaboration responding to client specifications."
+          "Built the Goodang warehouse information system, including an AI chatbot assistant.",
+          "Built frontend modules with Vue.js (JavaScript), REST APIs with Laravel (PHP), and a companion mobile app with Flutter (Dart).",
+          "Used Git and GitHub for version control and pull request reviews, and worked with the team to meet client requirements."
         ]
       },
       tags: ["Vue.js", "Laravel", "Flutter", "AI Chatbot", "Git / GitHub"]
@@ -43,12 +43,12 @@ const EXPERIENCE_DATA = {
       company: "Google Developer Group on Campus (GDGoC) UNESA",
       bullets: {
         id: [
-          "Mengikuti technical study jam, hands-on workshop, dan diskusi arsitektur pengembangan aplikasi Android serta teknologi Google ecosystem.",
-          "Membangun kolaborasi teknis lintas disiplin dalam pemecahan masalah komputasi berbasis mobile framework."
+          "Ikut study jam, workshop praktik, dan diskusi arsitektur seputar pengembangan aplikasi Android dan teknologi Google.",
+          "Bekerja sama dengan anggota lintas bidang untuk memecahkan masalah pemrograman dengan framework mobile."
         ],
         en: [
-          "Participated in technical study jams, hands-on development workshops, and architectural sessions on Android and Google ecosystem technologies.",
-          "Collaborated in cross-disciplinary engineering teams to solve computational problems with modern mobile frameworks."
+          "Joined study jams, hands-on workshops, and architecture discussions on Android and Google technologies.",
+          "Worked with members from other fields to solve programming problems using mobile frameworks."
         ]
       },
       tags: ["Android", "Google Tech", "Mobile Dev"]
@@ -66,10 +66,10 @@ const EXPERIENCE_DATA = {
       company: "Skuling",
       bullets: {
         id: [
-          "Berbagi pengalaman, motivasi, dan materi edukatif kepada siswa SMA serta mahasiswa baru terkait persiapan akademik dan pengenalan dunia coding perangkat lunak."
+          "Berbagi pengalaman dan tips belajar coding kepada siswa SMA dan mahasiswa baru, mulai dari persiapan akademik sampai mengenal dunia software."
         ],
         en: [
-          "Shared practical experiences, educational mentorship, and study methodologies to high school students and university freshmen regarding software development."
+          "Shared experience and study tips on software development with high school students and university freshmen."
         ]
       },
       tags: ["Mentorship", "Community", "Education"]
@@ -87,10 +87,10 @@ const EXPERIENCE_DATA = {
       company: "Google Developer Group Surabaya",
       bullets: {
         id: [
-          "Mengikuti konferensi dan sesi teknis untuk memperluas wawasan mengenai ekosistem teknologi modern, arsitektur cloud, dan penerapan Agentic AI terkini."
+          "Mengikuti keynote dan sesi teknis tentang teknologi modern, arsitektur cloud, dan perkembangan Agentic AI."
         ],
         en: [
-          "Attended technical keynotes and breakout sessions exploring modern cloud architectures, developer ecosystems, and emerging Agentic AI capabilities."
+          "Attended keynotes and breakout sessions on modern technology, cloud architecture, and Agentic AI."
         ]
       },
       tags: ["Agentic AI", "Cloud", "Tech Conference"]
@@ -110,8 +110,8 @@ const EXPERIENCE_DATA = {
       },
       organization: "Google Developer Group on Campus (GDGoC) UNESA",
       description: {
-        id: "Berperan dalam perancangan konsep program kerja, inovasi kurikulum kegiatan teknis, serta inisiatif kolaboratif untuk komunitas developer mahasiswa di kampus.",
-        en: "Spearheaded work program ideation, curriculum innovation for developer study tracks, and collaborative initiatives across the university developer community."
+        id: "Ikut merancang konsep program kerja, ide kegiatan teknis, dan inisiatif kolaborasi untuk komunitas developer mahasiswa di kampus.",
+        en: "Helped shape work program concepts, technical event ideas, and collaboration initiatives for the campus student developer community."
       }
     },
     {
@@ -124,17 +124,17 @@ const EXPERIENCE_DATA = {
         id: "April – Mei 2026",
         en: "April – May 2026"
       },
-      organization: "Fakultas Vokasi, Universitas Negeri Surabaya",
+      organization: { id: "Fakultas Vokasi, Universitas Negeri Surabaya", en: "Faculty of Vocational Studies, Universitas Negeri Surabaya" },
       bullets: {
         id: [
-          "Mengoordinasikan persiapan dan pelaksanaan workshop persiapan olimpiade vokasi, termasuk perumusan tema, timeline, dan kebutuhan kegiatan.",
-          "Menyelaraskan koordinasi lintas divisi kepanitiaan, pihak dekanat fakultas, serta pemateri workshop.",
-          "Menyiapkan dokumen pertanggungjawaban kegiatan resmi (LPJ/SPJ)."
+          "Mengoordinasi persiapan dan pelaksanaan workshop persiapan olimpiade vokasi: menentukan tema, jadwal, dan kebutuhan acara.",
+          "Menjembatani komunikasi antardivisi kepanitiaan, pihak dekanat, dan pemateri.",
+          "Menyusun laporan pertanggungjawaban kegiatan (LPJ/SPJ)."
         ],
         en: [
-          "Coordinated preparation and operational execution for the vocational olympiad workshop, establishing themes, milestones, and logistics.",
-          "Bridged communication across cross-functional student committee divisions, faculty deanship, and guest keynote speakers.",
-          "Prepared official event accountability reports (LPJ/SPJ) with compliance standards."
+          "Coordinated preparation and delivery of the vocational olympiad workshop, including theme, timeline, and event needs.",
+          "Kept committee divisions, the faculty deanship, and speakers in sync.",
+          "Wrote the official event accountability reports (LPJ/SPJ)."
         ]
       }
     },
@@ -150,8 +150,8 @@ const EXPERIENCE_DATA = {
       },
       organization: "BEM Fakultas Vokasi UNESA",
       description: {
-        id: "Mendukung pelaksanaan program kerja riset inovasi teknologi, koordinasi internal antar departemen, dan penyelesaian tugas organisasi secara konsisten.",
-        en: "Supported technological innovation initiatives, internal inter-departmental coordination, and timely delivery of organizational objectives."
+        id: "Membantu program kerja riset dan inovasi teknologi, koordinasi antardepartemen, dan menyelesaikan tugas organisasi tepat waktu.",
+        en: "Supported research and technology innovation programs, coordinated across departments, and delivered organizational tasks on time."
       }
     },
     {
@@ -162,10 +162,10 @@ const EXPERIENCE_DATA = {
             id: "Koordinator Sie Perlengkapan — LKMM-TM BEM Vokasi",
             en: "Logistics Coordinator — LKMM-TM BEM Vokasi"
           },
-          period: "September 2026",
+          period: { id: "September 2026", en: "September 2026" },
           desc: {
-            id: "Mengoordinasikan logistik, alat operasional, dan kesiapan tim lapangan.",
-            en: "Coordinated operational equipment, event supplies, and field readiness for student leadership training."
+            id: "Mengoordinasi logistik, peralatan, dan kesiapan tim lapangan.",
+            en: "Coordinated equipment, supplies, and field team readiness for the leadership training."
           }
         },
         {
@@ -173,10 +173,10 @@ const EXPERIENCE_DATA = {
             id: "PIC / Pendamping Gugus — PKKMB Fakultas Vokasi",
             en: "Cohort Facilitator (PIC) — PKKMB Faculty of Vocational Studies"
           },
-          period: "Agustus 2026",
+          period: { id: "Agustus 2026", en: "August 2026" },
           desc: {
-            id: "Mendampingi orientasi mahasiswa baru dan mengoordinasikan kebutuhan gugus.",
-            en: "Mentored freshman student cohorts and facilitated daily operational communication with the organizing board."
+            id: "Mendampingi gugus mahasiswa baru selama orientasi dan mengurus kebutuhan gugus.",
+            en: "Guided a cohort of freshmen through orientation and handled the cohort's needs."
           }
         },
         {
@@ -184,10 +184,10 @@ const EXPERIENCE_DATA = {
             id: "Liaison Officer (LO) — Olimpiade Vokasi Indonesia (OLIVIA 2026)",
             en: "Liaison Officer (LO) — Indonesian Vocational Olympiad (OLIVIA 2026)"
           },
-          period: "Agustus 2026",
+          period: { id: "Agustus 2026", en: "August 2026" },
           desc: {
-            id: "Mendampingi delegasi peserta kompetisi nasional dan memfasilitasi komunikasi operasional.",
-            en: "Assisted national competition delegate teams and managed logistics coordination during the national event."
+            id: "Mendampingi delegasi peserta lomba nasional dan membantu komunikasi di lapangan.",
+            en: "Assisted national competition delegations and helped with on-site communication."
           }
         },
         {
@@ -197,8 +197,8 @@ const EXPERIENCE_DATA = {
           },
           period: "2022 – 2025",
           desc: {
-            id: "Mengelola administrasi persuratan, notulensi rapat, dan program diskusi bahasa Inggris.",
-            en: "Administered official correspondence, meeting minutes, and facilitated English debate and practice workshops."
+            id: "Mengurus surat-menyurat, notulen rapat, dan program latihan diskusi bahasa Inggris.",
+            en: "Handled correspondence, meeting minutes, and English discussion and practice sessions."
           }
         }
       ]
@@ -217,14 +217,14 @@ const EXPERIENCE_DATA = {
         id: "D4 Manajemen Informatika • Fakultas Vokasi",
         en: "Bachelor of Applied Science in Informatics Management • Faculty of Vocational Studies"
       },
-      gpa: "3,87",
+      gpa: { id: "3,87", en: "3.87" },
       gpaLabel: {
         id: "Indeks Prestasi Kumulatif (IPK)",
         en: "Cumulative Grade Point Average (GPA)"
       },
       description: {
-        id: "Program studi terapan (vokasi) yang mengintegrasikan rekayasa sistem informasi, arsitektur basis data, pengembangan aplikasi mobile dan web berstandar industri, serta tata kelola proyek TI modern.",
-        en: "Applied vocational program integrating enterprise information system engineering, database architectures, industry-grade web and mobile app development, and agile project governance."
+        id: "Program studi terapan (vokasi) yang mencakup rekayasa sistem informasi, arsitektur database, pengembangan aplikasi web dan mobile sesuai standar industri, serta manajemen proyek TI.",
+        en: "Applied vocational program covering information systems engineering, database design, industry-standard web and mobile development, and IT project management."
       }
     },
     {
@@ -239,17 +239,17 @@ const EXPERIENCE_DATA = {
         en: "Software Engineering (RPL)"
       },
       description: {
-        id: "Fondasi dalam paradigma Object Oriented Programming (OOP), database relasional MySQL, pengembangan aplikasi web, dan software solutions.",
-        en: "Solid foundation in Object-Oriented Programming (OOP) paradigms, relational MySQL databases, full-stack web development, and desktop solutions."
+        id: "Dasar-dasar Object Oriented Programming (OOP), database relasional MySQL, pengembangan aplikasi web, dan software solutions.",
+        en: "Foundations in Object-Oriented Programming (OOP), relational MySQL databases, web development, and software solutions."
       },
       bullets: {
         id: [
-          "Meraih Juara 2 LKS Tingkat Kabupaten Sidoarjo bidang IT Software Solutions for Business (2024).",
-          "Aktif sebagai pengurus inti / Sekretaris di English Club sekolah."
+          "Juara 2 LKS tingkat Kabupaten Sidoarjo bidang IT Software Solutions for Business (2024).",
+          "Pengurus inti sekaligus Sekretaris English Club sekolah."
         ],
         en: [
-          "Awarded 2nd Place in LKS Sidoarjo Regency for IT Software Solutions for Business (2024).",
-          "Served as Core Board Secretary of the school's English Club."
+          "2nd Place at the Sidoarjo Regency LKS in IT Software Solutions for Business (2024).",
+          "Core board member and Secretary of the school's English Club."
         ]
       }
     }

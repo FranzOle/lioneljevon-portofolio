@@ -16,10 +16,10 @@ const CREDENTIALS_DATA = {
         en: "International"
       },
       year: "2026",
-      team: "Tim MBG",
+      team: { id: "Tim MBG", en: "Team MBG" },
       description: {
-        id: "Platform Matching KKN (BaktiNusantara) berbasis pendekatan algoritma Haversine dan teknologi Artificial Intelligence.",
-        en: "KKN matching platform (BaktiNusantara) engineered with Haversine distance algorithm and Artificial Intelligence."
+        id: "Platform pencocokan KKN (BaktiNusantara) yang memakai algoritma Haversine dan kecerdasan buatan (AI).",
+        en: "KKN matching platform (BaktiNusantara) built with the Haversine algorithm and AI."
       },
       link: "projects.html#baktinusantara",
       linkText: {
@@ -30,8 +30,8 @@ const CREDENTIALS_DATA = {
     {
       id: "inosains",
       title: {
-        id: "Juara Favorit — Inosains LKTI Nasional",
-        en: "Favorite Winner — Inosains National Scientific Paper"
+        id: "Juara Favorit — LKTI Nasional Inosains",
+        en: "Favorite Winner — Inosains National Scientific Paper Competition"
       },
       tag: {
         id: "Karya Tulis Ilmiah",
@@ -43,8 +43,8 @@ const CREDENTIALS_DATA = {
         en: "National Level"
       },
       description: {
-        id: "Lomba Karya Tulis Ilmiah (LKTI) nasional dengan fokus inovasi solusi teknologi dan rekayasa terapan.",
-        en: "National scientific paper competition focusing on applied engineering innovations and technological solutions."
+        id: "Lomba karya tulis ilmiah tingkat nasional dengan fokus pada inovasi solusi teknologi dan rekayasa terapan.",
+        en: "A national scientific paper competition focused on technology solutions and applied engineering."
       }
     },
     {
@@ -63,8 +63,8 @@ const CREDENTIALS_DATA = {
         en: "Informatics Field"
       },
       description: {
-        id: "Olimpiade Sains dan Kompetisi Akademik bidang Informatika tingkat perguruan tinggi dan vokasi.",
-        en: "Science Olympiad and Academic Competition in Informatics for university and vocational students."
+        id: "Olimpiade sains dan kompetisi akademik bidang Informatika untuk mahasiswa dan siswa vokasi.",
+        en: "Science olympiad and academic competition in Informatics for university and vocational students."
       }
     },
     {
@@ -80,8 +80,8 @@ const CREDENTIALS_DATA = {
       year: "2024",
       team: "SMKN 2 Buduran",
       description: {
-        id: "Lomba Kompetensi Siswa (LKS) Kabupaten Sidoarjo. Mengembangkan solusi perangkat lunak enterprise lengkap dengan basis data dan desktop architecture.",
-        en: "Vocational Student Skills Competition (LKS) Sidoarjo Regency. Developed full-featured enterprise software solutions with relational databases and desktop architecture."
+        id: "Lomba Kompetensi Siswa (LKS) Kabupaten Sidoarjo. Membuat aplikasi perangkat lunak bisnis lengkap dengan database dan aplikasi desktop.",
+        en: "Sidoarjo Regency Vocational Student Skills Competition (LKS). Built a complete business software application with a database and a desktop app."
       }
     },
     {
@@ -95,10 +95,10 @@ const CREDENTIALS_DATA = {
         en: "Innovation Challenge"
       },
       year: "2025",
-      team: "Tim Society.co",
+      team: { id: "Tim Society.co", en: "Team Society.co" },
       description: {
-        id: "Perancangan solusi inovatif untuk tantangan industri bersama Tim Society.co.",
-        en: "Conceived technological and operational solutions for real-world industrial challenges with Team Society.co."
+        id: "Merancang solusi inovatif untuk tantangan industri bersama Tim Society.co.",
+        en: "Designed innovative solutions for industry challenges together with Team Society.co."
       }
     }
   ],
@@ -120,8 +120,8 @@ const CREDENTIALS_DATA = {
         en: "Industry Certification"
       },
       description: {
-        id: "Uji kompetensi keahlian resmi standar industri dalam rekayasa aplikasi perangkat bergerak.",
-        en: "Official industry-standard competency assessment in mobile application engineering."
+        id: "Uji kompetensi resmi berstandar industri di bidang pengembangan aplikasi mobile.",
+        en: "Official industry-standard competency test in mobile app development."
       }
     },
     {
@@ -140,8 +140,8 @@ const CREDENTIALS_DATA = {
         en: "Government Certification"
       },
       description: {
-        id: "Sertifikasi keahlian pengembangan aplikasi web resmi dari Dinas Tenaga Kerja & Pendidikan Pemprov Jatim.",
-        en: "Certified qualification in web application engineering by the East Java Provincial Education and Manpower Office."
+        id: "Sertifikasi resmi pengembangan aplikasi web dari Dinas Tenaga Kerja & Pendidikan Pemprov Jatim.",
+        en: "Official web development certification from the East Java provincial education and manpower office."
       }
     },
     {
@@ -157,8 +157,8 @@ const CREDENTIALS_DATA = {
       category: "dev",
       badge: "Software Engineering",
       description: {
-        id: "Intensive bootcamp: arsitektur sistem modern, agile development, dan best practices software engineering.",
-        en: "Intensive training covering modern system architectures, agile sprint workflows, and software engineering best practices."
+        id: "Bootcamp intensif: arsitektur sistem modern, alur kerja agile, dan praktik terbaik software engineering.",
+        en: "Intensive bootcamp on modern system architecture, agile workflows, and software engineering best practices."
       }
     },
     {
@@ -174,8 +174,8 @@ const CREDENTIALS_DATA = {
       category: "dev",
       badge: "React.js",
       description: {
-        id: "Pelatihan hands-on arsitektur frontend component-based dengan React.js dan Hooks.",
-        en: "Hands-on engineering workshop on component-based frontend architectures using React.js and Hooks."
+        id: "Pelatihan praktik arsitektur frontend berbasis komponen dengan React.js dan Hooks.",
+        en: "Hands-on workshop on component-based frontend architecture with React.js and Hooks."
       }
     },
     {
@@ -192,7 +192,7 @@ const CREDENTIALS_DATA = {
       badge: "Project Management",
       description: {
         id: "Prinsip manajemen proyek software, alur sprint, manajemen risiko, dan komunikasi tim.",
-        en: "Software project management principles, agile sprint cadences, risk mitigation, and cross-functional team communication."
+        en: "Software project management principles, sprint workflows, risk management, and team communication."
       }
     },
     {
@@ -208,8 +208,8 @@ const CREDENTIALS_DATA = {
       category: "core",
       badge: "Analytics",
       description: {
-        id: "Analisis data, manipulasi spreadsheet, dan visualisasi metrik bisnis.",
-        en: "Data analytics fundamentals, spreadsheet modeling, and business metric visualizations."
+        id: "Dasar analisis data, pengolahan spreadsheet, dan visualisasi metrik bisnis.",
+        en: "Data analysis basics, spreadsheet work, and business metric visualization."
       }
     },
     {
@@ -225,8 +225,8 @@ const CREDENTIALS_DATA = {
       category: "dev",
       badge: "Mobile / Flutter",
       description: {
-        id: "Fondasi widget tree, state management, dan navigasi aplikasi mobile Flutter.",
-        en: "Core Flutter principles: widget trees, state handling, responsive mobile layouts, and application navigation."
+        id: "Dasar-dasar widget tree, state management, dan navigasi di aplikasi mobile Flutter.",
+        en: "Flutter basics: widget trees, state management, and navigation in mobile apps."
       }
     },
     {
@@ -242,8 +242,8 @@ const CREDENTIALS_DATA = {
       category: "dev",
       badge: "Fullstack Web",
       description: {
-        id: "Pembangunan aplikasi web end-to-end dengan database, server-side render, dan REST APIs.",
-        en: "End-to-end web engineering covering relational databases, server-side business logic, and RESTful APIs."
+        id: "Membangun aplikasi web end-to-end dengan database, logika sisi server, dan REST API.",
+        en: "Building web apps end to end with databases, server-side logic, and REST APIs."
       }
     },
     {
@@ -259,8 +259,8 @@ const CREDENTIALS_DATA = {
       category: "core",
       badge: "C++ Programming",
       description: {
-        id: "Optimasi alokasi memori, pointers, function overloading, dan rekursi dalam C++.",
-        en: "Memory management optimization, raw pointers, function overloading, and recursion techniques in C++."
+        id: "Pengelolaan memori, pointer, function overloading, dan rekursi di C++.",
+        en: "Memory management, pointers, function overloading, and recursion in C++."
       }
     },
     {
@@ -276,8 +276,8 @@ const CREDENTIALS_DATA = {
       category: "core",
       badge: "Functional / Haskell",
       description: {
-        id: "Pemrograman fungsional murni (pure functional), immutability, dan pattern matching.",
-        en: "Pure functional programming concepts, immutable data structures, type systems, and recursive pattern matching."
+        id: "Konsep pemrograman fungsional murni, immutability, dan pattern matching.",
+        en: "Pure functional programming concepts, immutability, and pattern matching."
       }
     },
     {
@@ -290,8 +290,8 @@ const CREDENTIALS_DATA = {
       category: "core",
       badge: "C++ Language",
       description: {
-        id: "Sertifikasi dasar dan lanjutan sintaks C++, OOP, class design, dan polymorphism.",
-        en: "Verification of fundamental and advanced C++ syntax, Object-Oriented design, and class polymorphism."
+        id: "Sertifikasi sintaks C++ dasar sampai lanjut, OOP, desain class, dan polymorphism.",
+        en: "Certification covering basic to advanced C++ syntax, OOP, class design, and polymorphism."
       }
     }
   ]

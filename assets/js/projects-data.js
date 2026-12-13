@@ -17,20 +17,20 @@ const PROJECTS_DATA = [
     tech: ["Next.js", "TypeScript", "Laravel (PHP)", "Tailwind CSS", "Leaflet", "Gemini AI", "Haversine Algorithm"],
     tags: ["Website", "Next.js", "TypeScript", "Laravel", "Leaflet", "AI", "Haversine", "Competition", "Team"],
     summary: {
-      id: "Platform KKN yang mempertemukan kebutuhan desa dengan keahlian mahasiswa lewat katalog pos, peta sebaran, aspirasi warga, dan asisten AI.",
+      id: "Platform KKN yang mencocokkan kebutuhan desa dengan keahlian mahasiswa, lengkap dengan katalog pos, peta sebaran, kanal aspirasi warga, dan asisten AI.",
       en: "KKN (community service) platform that connects village needs with student expertise through a needs catalog, a distribution map, resident aspirations, and an AI assistant."
     },
     description: {
-      id: "BaktiNusantara dikembangkan bersama Tim Memasak Bersama Gayatama (MBG) untuk kompetisi Gayatama 5. Frontend dibangun dengan Next.js App Router, TypeScript, dan Tailwind CSS dalam dua bahasa (ID dan EN), sedangkan backend REST API ditulis dengan Laravel. Platform ini menyatukan katalog pos kebutuhan KKN desa, peta sebaran berbasis Leaflet, kanal aspirasi warga, portofolio publik hasil KKN, serta portal terpisah untuk mahasiswa, dosen pembimbing, perangkat desa, dan admin. Jarak antara kampus dan desa dihitung dengan rumus Haversine, dan asisten AI Aira membantu pengguna menjelajahi data.",
+      id: "BaktiNusantara dibuat bersama Tim Memasak Bersama Gayatama (MBG) untuk kompetisi Gayatama 5. Frontend-nya memakai Next.js, TypeScript, dan Tailwind CSS dengan dua bahasa (ID dan EN), sedangkan backend-nya berupa REST API Laravel. Isinya katalog pos kebutuhan KKN, peta sebaran dengan Leaflet, kanal aspirasi warga, galeri hasil KKN, dan portal terpisah untuk mahasiswa, dosen pembimbing, perangkat desa, dan admin. Jarak kampus ke desa dihitung dengan rumus Haversine, dan asisten AI bernama Aira membantu pengguna menelusuri data.",
       en: "BaktiNusantara was built with Team Memasak Bersama Gayatama (MBG) for the Gayatama 5 competition. The frontend uses Next.js App Router, TypeScript, and Tailwind CSS in two languages (ID and EN), while the REST backend is written in Laravel. The platform brings together a catalog of village KKN needs, a Leaflet-based distribution map, a resident aspiration channel, a public portfolio of KKN results, and separate portals for students, supervising lecturers, village officials, and admins. Campus-to-village distance is computed with the Haversine formula, and the Aira AI assistant helps users explore the data."
     },
     keyFeatures: {
       id: [
-        "Katalog pos kebutuhan KKN dengan filter sektor SDG, rumpun jurusan, wilayah, dan status kuota",
-        "Peta sebaran interaktif berbasis Leaflet untuk kampus dan pos KKN, dengan filter provinsi, sektor, dan radius jarak",
-        "Perhitungan jarak kampus ke desa dengan formula Haversine, termasuk estimasi waktu tempuh dan kebutuhan surat izin orang tua",
-        "Kanal aspirasi warga desa dengan pelacakan status tiket, dan galeri portofolio publik hasil KKN",
-        "Portal berbasis peran (mahasiswa, dosen, perangkat desa, admin) dan asisten AI Aira berbasis Gemini"
+        "Katalog pos kebutuhan KKN yang bisa difilter berdasarkan sektor SDG, rumpun jurusan, wilayah, dan kuota",
+        "Peta interaktif (Leaflet) berisi kampus dan pos KKN, dengan filter provinsi, sektor, dan radius jarak",
+        "Jarak kampus ke desa dihitung dengan rumus Haversine, lengkap dengan perkiraan waktu tempuh dan penanda perlu tidaknya surat izin orang tua",
+        "Kanal aspirasi warga desa dengan pelacakan status tiket, serta galeri portofolio hasil KKN",
+        "Portal sesuai peran (mahasiswa, dosen, perangkat desa, admin) dan asisten AI Aira berbasis Gemini"
       ],
       en: [
         "KKN needs catalog filterable by SDG sector, major group, region, and quota status",
@@ -56,19 +56,19 @@ const PROJECTS_DATA = [
     tech: ["Laravel (PHP)", "Vue.js", "Flutter (Dart)", "Python", "MySQL", "REST API"],
     tags: ["Website", "Mobile", "Laravel", "Vue.js", "Flutter", "Python", "AI Chatbot", "Internship"],
     summary: {
-      id: "Sistem manajemen pergudangan terpadu dengan integrasi AI Chatbot untuk asisten inventaris dan POS.",
+      id: "Sistem pergudangan dengan asisten AI chatbot untuk cek stok dan kasir (POS).",
       en: "Unified warehouse management system featuring an intelligent AI Chatbot for stock queries and integrated POS."
     },
     description: {
-      id: "Sistem informasi pergudangan yang dikembangkan selama menjalani program magang Software Engineer di CV Hexa Integra Mandiri IT Workshop. Arsitektur backend dibangun dengan Laravel (PHP), dashboard analitik web menggunakan Vue.js, aplikasi kurir mobile dengan Flutter (Dart), serta modul chatbot berbasis Python.",
+      id: "Sistem informasi pergudangan yang saya kerjakan selama magang Software Engineer di CV Hexa Integra Mandiri IT Workshop. Backend-nya Laravel (PHP), dashboard web-nya Vue.js, aplikasi mobile untuk kurir dibuat dengan Flutter (Dart), dan chatbot-nya ditulis dengan Python.",
       en: "Enterprise warehouse system developed during my Software Engineer Internship at CV Hexa Integra Mandiri IT Workshop. Features a Laravel (PHP) backend, Vue.js web analytics dashboard, Flutter (Dart) companion mobile app, and a dedicated Python-powered AI chatbot assistant."
     },
     keyFeatures: {
       id: [
-        "Chatbot Python interaktif untuk query ketersediaan stok barang dan saran restock",
-        "Manajemen multi-warehouse, pelacakan SKU, dan pencatatan mutasi barang",
-        "Dashboard web analitik inventaris berbasis Vue.js dan Laravel",
-        "Aplikasi mobile kurir dan staf gudang lapangan berbasis Flutter"
+        "Chatbot Python untuk menjawab pertanyaan stok barang dan memberi saran restock",
+        "Banyak gudang sekaligus, pelacakan SKU, dan pencatatan mutasi barang",
+        "Dashboard web berisi analitik inventaris, dibuat dengan Vue.js dan Laravel",
+        "Aplikasi mobile Flutter untuk kurir dan staf gudang di lapangan"
       ],
       en: [
         "Interactive Python chatbot answering real-time stock availability and restock alerts",
@@ -93,19 +93,19 @@ const PROJECTS_DATA = [
     tech: ["Flutter (Dart)", "ESP32 (C++)", "Firebase", "REST API", "Cloud Telemetry"],
     tags: ["Mobile", "Flutter", "ESP32", "C++", "IoT", "Firebase", "Team"],
     summary: {
-      id: "Ekosistem smart water dispenser dengan aplikasi mobile Flutter dan telemetri IoT ESP32 secara real-time.",
+      id: "Dispenser air minum pintar: aplikasi mobile Flutter yang membaca data real-time dari perangkat IoT berbasis ESP32.",
       en: "Smart water dispenser ecosystem with a Flutter mobile app and real-time ESP32 IoT telemetry."
     },
     description: {
-      id: "PureDrop adalah ekosistem dispenser air minum pintar terintegrasi IoT. Menggabungkan hardware mikrokontroler ESP32 dengan sensor ultrasonik dan TDS yang diprogram dalam C++. Telemetri dikirim ke cloud Firebase dan dipantau pengguna secara langsung melalui aplikasi mobile Flutter.",
+      id: "PureDrop adalah dispenser air minum pintar yang terhubung ke IoT. Perangkatnya memakai mikrokontroler ESP32 dengan sensor ultrasonik dan sensor TDS, diprogram dengan C++. Datanya dikirim ke Firebase dan bisa dipantau langsung lewat aplikasi mobile Flutter.",
       en: "PureDrop is an integrated smart drinking water dispensing solution powered by IoT. Combining an ESP32 microcontroller with ultrasonic and TDS water quality sensors programmed in C++, telemetry streams to Firebase and is monitored in real-time via a Flutter mobile application."
     },
     keyFeatures: {
       id: [
-        "Monitoring ketinggian air dan deteksi galon habis secara real-time",
-        "Sensor kejernihan & TDS untuk memastikan higienitas air minum",
-        "Aplikasi mobile Flutter untuk transaksi dan riwayat penggunaan",
-        "Integrasi sistem remote dispenser control berbasis cloud"
+        "Pemantauan ketinggian air dan deteksi galon habis secara real-time",
+        "Sensor kejernihan dan TDS untuk mengecek kualitas air minum",
+        "Aplikasi Flutter untuk transaksi dan riwayat penggunaan",
+        "Kontrol dispenser jarak jauh lewat cloud"
       ],
       en: [
         "Real-time water level tracking and automated low-volume alerts",
@@ -130,21 +130,21 @@ const PROJECTS_DATA = [
     tech: ["Laravel 10 (PHP)", "Laravel Sanctum", "MySQL", "REST API", "Google OAuth", "React.js", "Flutter (Dart)"],
     tags: ["Website", "Mobile", "Laravel", "React.js", "Flutter", "REST API", "MySQL", "Authentication", "In Development"],
     summary: {
-      id: "Platform belajar interaktif untuk struktur data, algoritma, matematika diskrit, dan OOP, lengkap dengan kuis, pelacakan progres, dan forum diskusi.",
+      id: "Platform belajar interaktif untuk struktur data, algoritma, matematika diskrit, dan OOP, dengan kuis, pelacakan progres, dan forum diskusi.",
       en: "Interactive learning platform for data structures, algorithms, discrete mathematics, and OOP, with quizzes, progress tracking, and a discussion forum."
     },
     description: {
-      id: "Structify adalah platform belajar ilmu komputer berbasis web dan mobile. Backend-nya dibangun dengan Laravel 10 sebagai REST API (autentikasi Laravel Sanctum dan Google OAuth, basis data MySQL) yang melayani klien React.js dan Flutter. Materi terbagi dalam empat jalur: Struktur Data, Algoritma & Pemrograman, Matematika Diskrit, dan OOP, masing-masing dengan topik, bank soal kuis, dan forum diskusi. Perancangannya didokumentasikan lengkap dengan SRS, ERD, DFD, serta sequence dan use case diagram.",
+      id: "Structify adalah platform belajar ilmu komputer untuk web dan mobile. Backend-nya REST API Laravel 10 (autentikasi Sanctum dan Google OAuth, database MySQL) yang melayani klien React.js dan Flutter. Materinya terbagi dalam empat jalur: Struktur Data, Algoritma & Pemrograman, Matematika Diskrit, dan OOP. Tiap jalur punya topik, bank soal kuis, dan forum diskusi. Rancangannya didokumentasikan dalam SRS, ERD, DFD, serta sequence dan use case diagram.",
       en: "Structify is a web and mobile computer science learning platform. Its backend is a Laravel 10 REST API (Laravel Sanctum and Google OAuth authentication, MySQL database) serving React.js and Flutter clients. Content is organised into four tracks: Data Structures, Algorithms & Programming, Discrete Mathematics, and OOP, each with topics, a quiz question bank, and a discussion forum. The design is documented with an SRS, ERD, DFD, and sequence and use case diagrams."
     },
     keyFeatures: {
       id: [
-        "Empat jalur belajar dengan topik terurut, dan pelacakan progres serta riwayat kuis per pengguna",
-        "Sistem kuis: bank soal per topik, pengiriman jawaban, skor, dan riwayat percobaan",
+        "Empat jalur belajar dengan topik berurutan, plus pelacakan progres dan riwayat kuis per pengguna",
+        "Kuis dengan bank soal per topik, skor, dan riwayat percobaan",
         "Forum diskusi dengan balasan, upvote, dan tag topik",
-        "Autentikasi Laravel Sanctum dengan login Google, reset password, dan manajemen peran",
-        "Panel admin: kelola soal, moderasi pengguna (ban dan promosi), dan analitik",
-        "Dokumentasi perancangan: SRS, ERD, DFD, sequence diagram, dan use case diagram"
+        "Login dengan Laravel Sanctum dan Google, reset password, serta pengaturan peran",
+        "Panel admin untuk mengelola soal, memoderasi pengguna (ban dan promosi), dan melihat analitik",
+        "Dokumen perancangan: SRS, ERD, DFD, sequence diagram, dan use case diagram"
       ],
       en: [
         "Four learning tracks with ordered topics, plus per-user progress tracking and quiz history",
@@ -168,28 +168,30 @@ const PROJECTS_DATA = [
     contextLabel: { id: "Developer Tools", en: "Developer Tools" },
     award: null,
     status: null,
-    tech: ["Python", "CLI", "Directed Acyclic Graph (DAG)", "Topological Sort"],
-    tags: ["Desktop & CLI", "Python", "CLI", "Graph Algorithms", "DevTools"],
+    tech: ["Python", "Click", "SQLAlchemy", "MySQL", "DFS / BFS", "Topological Sort"],
+    tags: ["Desktop & CLI", "Python", "CLI", "Graph Algorithms", "MySQL", "DevTools"],
     summary: {
-      id: "Tool baris perintah berbasis Python untuk menganalisis dan mendeteksi dependensi siklik menggunakan DAG.",
-      en: "Python command-line utility for resolving package dependency trees and detecting circular dependencies with DAG."
+      id: "Tool CLI berbasis Python yang meniru package manager: menyelesaikan dependensi, menampilkan pohon dependensi, dan mendeteksi dependensi melingkar serta konflik versi.",
+      en: "Python CLI that mimics a package manager: it resolves dependencies, shows the dependency tree, and detects circular dependencies and version conflicts."
     },
     description: {
-      id: "DepSolve CLI adalah alat bantu pengembang berbasis Python murni untuk memvalidasi dan menyelesaikan grafik dependensi perangkat lunak. Dibangun menggunakan konsep graf berarah tanpa siklus (Directed Acyclic Graph / DAG) dan Topological Sort untuk mendeteksi circular dependencies serta menentukan urutan build deterministik.",
-      en: "DepSolve CLI is a pure Python command-line utility engineered to validate and resolve software dependency graphs. Built on Directed Acyclic Graph (DAG) principles and Topological Sorting, it detects circular dependency cycles and calculates deterministic build orders."
+      id: "DepSolve CLI adalah aplikasi command-line Python yang meniru cara kerja package manager seperti npm atau pip. Hubungan antarpaket dimodelkan sebagai graf berarah, lalu dianalisis dengan DFS, BFS, dan topological sort untuk menentukan urutan instalasi, mendeteksi dependensi melingkar, dan memeriksa versi. Data paket disimpan di MySQL lewat SQLAlchemy, dan perintahnya dibuat dengan Click.",
+      en: "DepSolve CLI is a Python command-line app that mimics how package managers like npm or pip work. Package relationships are modeled as a directed graph and analyzed with DFS, BFS, and topological sort to work out the install order, detect circular dependencies, and check versions. Package data lives in MySQL through SQLAlchemy, and the commands are built with Click."
     },
     keyFeatures: {
       id: [
-        "Pendeteksian dependensi siklik (circular dependency cycle) secara otomatis",
-        "Topological Sorting engine untuk menentukan urutan instalasi/build yang benar",
-        "Visualisasi pohon dependensi dalam format teks ASCII di terminal",
-        "Ekspor matriks dependensi ke format JSON"
+        "Install dan remove paket beserta seluruh dependensinya; penghapusan ditolak kalau paket masih dibutuhkan paket lain",
+        "Deteksi dependensi melingkar dengan DFS (perintah check)",
+        "Urutan instalasi yang benar lewat topological sort",
+        "Pohon dependensi per level dengan BFS (perintah tree)",
+        "Pengecekan konflik versi antarpaket yang terpasang (perintah conflicts)"
       ],
       en: [
-        "Automated circular dependency cycle detection and traceback",
-        "Topological Sorting engine computing deterministic build order",
-        "Clean ASCII tree representation rendered directly in terminal",
-        "Export dependency matrix to structured JSON format"
+        "Install and remove packages along with all their dependencies; removal is refused while another package still needs it",
+        "Circular dependency detection with DFS (the check command)",
+        "Correct install order from a topological sort",
+        "Level-by-level dependency tree with BFS (the tree command)",
+        "Version conflict checks across installed packages (the conflicts command)"
       ]
     },
     github: "https://github.com/lioneljevoon12/DepSolve-CLI",
@@ -206,27 +208,29 @@ const PROJECTS_DATA = [
     award: null,
     status: null,
     tech: ["Laravel (PHP)", "Blade", "JavaScript", "MySQL", "Tailwind CSS"],
-    tags: ["Website", "Laravel", "PHP", "Blade", "JavaScript", "POS", "Business"],
+    tags: ["Website", "Laravel", "PHP", "Blade", "POS", "Business"],
     summary: {
-      id: "Sistem kasir dan manajemen operasional kedai kopi dengan pemantauan stok bahan baku dan laporan omzet.",
-      en: "Point of sale and coffeeshop operations system with raw bean inventory tracking and daily revenue reports."
+      id: "Aplikasi kasir (POS) untuk kedai kopi, lengkap dengan manajemen menu, riwayat transaksi, dan laporan penjualan.",
+      en: "Point-of-sale app for a coffee shop, with menu management, transaction history, and sales reports."
     },
     description: {
-      id: "Aplikasi Point of Sales (POS) berbasis Laravel (PHP) dan Blade yang dirancang khusus untuk alur kerja kedai kopi. Mengakomodasi modifikasi pesanan minuman (sugar level, size, extra shot), manajemen stok biji kopi, cetak struk kasir, serta rekapitulasi laba harian.",
-      en: "Point of Sale (POS) application built with Laravel (PHP) and Blade tailored for specialty coffee workflows. Handles drink customizations (sugar levels, size, add-ons), raw ingredient depletion tracking, cashier receipts, and daily sales analytics."
+      id: "Aplikasi Point of Sale berbasis Laravel dan Blade untuk kedai kopi. Kasir memilih menu per kategori, memasukkannya ke keranjang, lalu checkout dengan tunai, kartu, atau QRIS, dan struknya bisa dicetak. Manajer bisa mengelola menu dan kategori, melihat laporan penjualan harian, mengekspor laporan, dan mengatur data karyawan. Akses dibatasi berdasarkan peran, misalnya manajer, kasir, dan supervisor.",
+      en: "A point-of-sale app for a coffee shop, built with Laravel and Blade. Cashiers pick items by category, add them to the cart, and check out with cash, card, or QRIS, and the receipt can be printed. Managers can manage the menu and categories, view daily sales reports, export them, and manage employee data. Access is limited by role, such as manager, cashier, and supervisor."
     },
     keyFeatures: {
       id: [
-        "Antarmuka kasir responsif yang ramah layar sentuh",
-        "Manajemen resep & pengurangan stok otomatis bahan baku saat pesanan dibuat",
-        "Laporan keuangan komprehensif (laba kotor, produk terlaris, jam sibuk)",
-        "Dukungan multi-kasir dengan sistem login aman"
+        "Layar kasir dengan menu per kategori (food, drinks, snacks, dessert), keranjang, dan checkout",
+        "Pembayaran tunai, kartu, atau QRIS, dengan struk untuk tiap pesanan",
+        "Manajemen menu dan kategori (tambah, ubah, hapus), lengkap dengan foto produk",
+        "Laporan penjualan: pendapatan harian, jumlah transaksi, riwayat transaksi, dan ekspor",
+        "Akses berdasarkan peran, plus pengaturan profil, identitas toko, dan karyawan"
       ],
       en: [
-        "Rapid cashier interface optimized for touchscreen monitors and tablets",
-        "Recipe-linked inventory tracking with automatic ingredient deduction",
-        "Financial reporting suite (gross profit, top-selling items, peak hours)",
-        "Role-based multi-cashier access with secure authentication"
+        "Cashier screen with menu by category (food, drinks, snacks, dessert), a cart, and checkout",
+        "Cash, card, or QRIS payment, with a receipt for each order",
+        "Menu and category management (add, edit, delete) with product photos",
+        "Sales reports: daily revenue, transaction count, transaction history, and export",
+        "Role-based access, plus profile, store identity, and employee settings"
       ]
     },
     github: "https://github.com/lioneljevoon12/APIPICOFFE",
@@ -245,18 +249,18 @@ const PROJECTS_DATA = [
     tech: ["Android (Java/Kotlin)", "Laravel (PHP)", "REST API", "MySQL"],
     tags: ["Mobile", "Android", "Java", "Kotlin", "Laravel", "PHP", "REST API", "Business"],
     summary: {
-      id: "Sistem reservasi jadwal salon dengan klien mobile native Android dan backend Laravel REST API.",
+      id: "Aplikasi reservasi salon dengan klien Android native dan backend REST API Laravel.",
       en: "Salon appointment booking system with native Android client app and Laravel REST API backend."
     },
     description: {
-      id: "D'Salon adalah sistem informasi salon terintegrasi. Frontend mobile dikembangkan secara native untuk Android menggunakan Java/Kotlin, terhubung via REST API ke server backend Laravel (PHP) dan basis data relasional MySQL.",
+      id: "D'Salon adalah sistem informasi salon. Aplikasi mobile-nya native Android (Java/Kotlin) dan terhubung lewat REST API ke backend Laravel (PHP) dengan database MySQL.",
       en: "D'Salon is an integrated salon management solution. The mobile client is natively built for Android using Java/Kotlin, interfacing via REST API with a robust Laravel (PHP) backend and MySQL database."
     },
     keyFeatures: {
       id: [
-        "Aplikasi native Android dengan navigasi mulus dan UI responsif",
-        "Backend RESTful API dibangun dengan Laravel (PHP) & MySQL",
-        "Booking jadwal appointment dengan pemilihan stylist dan jam perawatan",
+        "Aplikasi Android native dengan navigasi dan tampilan yang responsif",
+        "Backend REST API dengan Laravel (PHP) dan MySQL",
+        "Booking jadwal dengan pilihan stylist dan jam perawatan",
         "Dashboard admin web untuk memantau kalender reservasi harian"
       ],
       en: [
@@ -282,20 +286,20 @@ const PROJECTS_DATA = [
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Laravel 12 (REST API)", "Laravel Sanctum", "Leaflet", "MySQL"],
     tags: ["Website", "Next.js", "TypeScript", "Laravel", "REST API", "Leaflet", "Community", "Social"],
     summary: {
-      id: "Platform web untuk mendata kucing kampus, memfasilitasi adopsi yang terverifikasi, dan mengelola perawatan lewat dashboard pengurus.",
+      id: "Platform web untuk mendata kucing kampus, mengelola adopsi yang terverifikasi, dan memantau perawatan lewat dashboard pengurus.",
       en: "Web platform to catalog campus cats, run verified adoptions, and manage their care through a caretaker dashboard."
     },
     description: {
-      id: "Meownesa adalah platform informasi populasi dan adopsi kucing kampus yang dikelola bersama komunitas Jaga Satwa. Frontend dibangun dengan Next.js, TypeScript, dan Tailwind CSS, sedangkan backend berupa REST API Laravel 12 dengan autentikasi Sanctum dan verifikasi dua langkah untuk staf. Pengunjung dapat menelusuri direktori kucing dengan filter dan peta lokasi, mengajukan adopsi dan melacak statusnya, membaca artikel, serta berdonasi. Pengurus mengelola data kucing, kesehatan, jadwal pakan, laporan lapangan, proses adopsi, dan pemantauan pasca-adopsi dari dashboard admin.",
+      id: "Meownesa adalah platform untuk mendata dan mengadopsikan kucing kampus, dikelola bersama komunitas Jaga Satwa. Frontend-nya Next.js, TypeScript, dan Tailwind CSS, sedangkan backend-nya REST API Laravel 12 dengan autentikasi Sanctum dan verifikasi dua langkah untuk staf. Pengunjung bisa menelusuri direktori kucing lewat filter dan peta, mengajukan adopsi dan melacak statusnya, membaca artikel, dan berdonasi. Pengurus mengelola data kucing, kesehatan, jadwal pakan, laporan lapangan, proses adopsi, dan pemantauan pasca-adopsi lewat dashboard admin.",
       en: "Meownesa is a campus cat population and adoption platform run together with the Jaga Satwa community. The frontend is built with Next.js, TypeScript, and Tailwind CSS, while the backend is a Laravel 12 REST API with Sanctum authentication and two-step verification for staff. Visitors can browse a cat directory with filters and a location map, apply for adoption and track its status, read articles, and donate. Caretakers manage cat records, health, feeding schedules, field reports, the adoption process, and post-adoption monitoring from the admin dashboard."
     },
     keyFeatures: {
       id: [
-        "Direktori kucing dengan pencarian, filter kampus, status, dan jenis kelamin, plus peta sebaran lokasi berbasis Leaflet",
-        "Pengajuan adopsi dengan alur verifikasi dan pelacakan status pengajuan",
+        "Direktori kucing dengan pencarian, filter kampus, status, dan jenis kelamin, plus peta lokasi (Leaflet)",
+        "Pengajuan adopsi dengan alur verifikasi dan pelacakan status",
         "Dashboard pengurus untuk data kucing, kesehatan, jadwal pakan, laporan lapangan, dan notifikasi",
-        "Pemantauan pasca-adopsi, laporan adopter, dan audit log aktivitas",
-        "Artikel edukasi, halaman donasi, dan keamanan staf dengan verifikasi dua langkah serta manajemen sesi"
+        "Pemantauan pasca-adopsi, laporan adopter, dan audit log",
+        "Artikel edukasi, halaman donasi, serta verifikasi dua langkah dan manajemen sesi untuk staf"
       ],
       en: [
         "Cat directory with search and campus, status, and gender filters, plus a Leaflet location map",
@@ -321,20 +325,20 @@ const PROJECTS_DATA = [
     tech: ["Kotlin (Android)", "Retrofit", "Laravel (REST API)", "Laravel Sanctum", "MySQL"],
     tags: ["Mobile", "Android", "Kotlin", "Retrofit", "Laravel", "REST API", "Business"],
     summary: {
-      id: "Aplikasi Android persewaan pakaian dan kostum dengan peran admin dan pelanggan, ditenagai REST API Laravel.",
+      id: "Aplikasi Android untuk persewaan pakaian dan kostum dengan peran admin dan pelanggan, ditenagai REST API Laravel.",
       en: "Android costume and fashion rental app with admin and customer roles, powered by a Laravel REST API."
     },
     description: {
-      id: "ClothesRent adalah sistem informasi persewaan pakaian dan busana. Aplikasi Android native ditulis dengan Kotlin dan berkomunikasi lewat Retrofit ke backend REST API Laravel dengan autentikasi Sanctum. Pelanggan dapat menelusuri kostum per kategori, melihat detail, memesan, dan membuka nota pesanan, sementara admin menambah kategori dan kostum serta memantau pesanan.",
+      id: "ClothesRent adalah sistem informasi persewaan pakaian dan kostum. Aplikasi Android-nya ditulis dengan Kotlin dan terhubung lewat Retrofit ke REST API Laravel dengan autentikasi Sanctum. Pelanggan bisa menelusuri kostum per kategori, melihat detailnya, memesan, dan membuka nota pesanan. Admin menambah kategori dan kostum, serta memantau pesanan.",
       en: "ClothesRent is an information system for clothing and costume rental. The native Android app is written in Kotlin and talks through Retrofit to a Laravel REST API backend with Sanctum authentication. Customers can browse costumes by category, view details, place orders, and open order receipts, while admins add categories and costumes and track orders."
     },
     keyFeatures: {
       id: [
-        "Peran admin dan pelanggan dengan alur login, registrasi, dan lupa kata sandi",
+        "Peran admin dan pelanggan, dengan login, registrasi, dan lupa kata sandi",
         "Katalog kostum per kategori dengan halaman detail",
         "Pemesanan, detail pesanan, dan nota sewa",
-        "Admin dapat menambah kategori dan kostum beserta unggah foto",
-        "Profil pengguna dengan ubah data dan unggah foto, dilayani REST API Laravel"
+        "Admin bisa menambah kategori dan kostum beserta foto",
+        "Profil pengguna yang bisa diubah, termasuk foto, lewat REST API Laravel"
       ],
       en: [
         "Admin and customer roles with login, registration, and forgot-password flows",
@@ -360,19 +364,19 @@ const PROJECTS_DATA = [
     tech: ["Laravel (PHP)", "React.js", "JavaScript", "MySQL", "Tailwind CSS"],
     tags: ["Website", "Laravel", "React.js", "PHP", "JavaScript", "Fullstack"],
     summary: {
-      id: "Aplikasi survei dinamis fullstack dengan backend Laravel dan antarmuka interaktif React.js.",
+      id: "Aplikasi survei dinamis dengan backend Laravel dan antarmuka React.js.",
       en: "Dynamic full-stack survey engine featuring a Laravel REST API backend and interactive React.js interface."
     },
     description: {
-      id: "Aplikasi fullstack yang menggabungkan backend Laravel (PHP) sebagai penyedia REST API dan frontend React.js untuk merakit formulir survei interaktif. Memungkinkan pembuatan kuesioner custom, pengumpulan respon real-time, dan ekspor data.",
+      id: "Aplikasi fullstack dengan backend Laravel (PHP) sebagai REST API dan frontend React.js untuk menyusun formulir survei. Pengguna bisa membuat kuesioner sendiri, mengumpulkan respons, dan mengekspor datanya.",
       en: "Full-stack application combining a Laravel (PHP) REST backend with a reactive React.js frontend. Enables dynamic questionnaire generation, real-time submission aggregation, and survey data export."
     },
     keyFeatures: {
       id: [
-        "Arsitektur decoupled modern: backend Laravel REST API & frontend React.js",
-        "Builder form kustom dengan penambahan beragam jenis pertanyaan dinamis",
-        "Visualisasi grafik chart respons secara real-time",
-        "Validasi input form yang ketat dan proteksi respon ganda"
+        "Backend Laravel REST API dan frontend React.js yang terpisah",
+        "Pembuat form dengan berbagai jenis pertanyaan",
+        "Grafik respons yang diperbarui secara real-time",
+        "Validasi input dan pencegahan pengisian ganda"
       ],
       en: [
         "Decoupled full-stack architecture: Laravel REST API & React.js frontend",
@@ -397,19 +401,19 @@ const PROJECTS_DATA = [
     tech: ["Laravel (PHP)", "Tailwind CSS", "Vite", "JavaScript", "MySQL"],
     tags: ["Website", "Laravel", "PHP", "Tailwind CSS", "JavaScript", "Productivity"],
     summary: {
-      id: "Aplikasi manajemen proyek kolaboratif dengan papan Kanban dan pelacakan milestone penugasan.",
+      id: "Aplikasi manajemen proyek tim dengan papan Kanban dan pelacakan milestone.",
       en: "Collaborative project management tool featuring interactive Kanban boards and milestone tracking."
     },
     description: {
-      id: "Aplikasi berbasis Laravel (PHP), Tailwind CSS, dan Vite untuk membantu tim pengembang mengelola alur kerja proyek secara terorganisir. Dilengkapi papan Kanban dinamis, penugasan tiket, batas waktu pengerjaan, dan audit log riwayat tugas.",
+      id: "Aplikasi berbasis Laravel (PHP), Tailwind CSS, dan Vite untuk membantu tim developer mengatur alur kerja proyek. Fiturnya papan Kanban, penugasan tiket, tenggat pengerjaan, dan riwayat perubahan tugas.",
       en: "Web application engineered with Laravel (PHP), Tailwind CSS, and Vite to help software teams manage project lifecycles. Features dynamic Kanban boards, ticket assignees, deadline tracking, and task revision logs."
     },
     keyFeatures: {
       id: [
-        "Papan Kanban interaktif dengan status tugas dinamis",
-        "Penetapan deadline tugas, tingkat prioritas, dan penanggung jawab",
-        "Pencatatan riwayat perubahan aktivitas proyek",
-        "Dashboard overview beban kerja tim"
+        "Papan Kanban interaktif dengan status tugas yang bisa diatur",
+        "Tenggat, prioritas, dan penanggung jawab untuk tiap tugas",
+        "Riwayat perubahan aktivitas proyek",
+        "Dashboard ringkasan beban kerja tim"
       ],
       en: [
         "Interactive Kanban task board with status workflows",
@@ -434,19 +438,19 @@ const PROJECTS_DATA = [
     tech: ["Laravel (PHP)", "Blade", "MySQL", "Bootstrap"],
     tags: ["Website", "Laravel", "PHP", "Blade", "CMS", "E-Commerce"],
     summary: {
-      id: "Sistem e-commerce dan operasional restoran dengan katalog menu dan back-office kasir.",
+      id: "Sistem e-commerce dan operasional restoran dengan katalog menu dan back-office untuk kasir.",
       en: "Restaurant ordering and e-commerce portal with dynamic menu catalogs and back-office cashier module."
     },
     description: {
-      id: "Platform restoran terintegrasi yang dibangun dengan Laravel (PHP) dan Blade. Menggabungkan etalase pemesanan makanan online untuk pengunjung dan dashboard admin/kasir untuk mengelola menu, kategori, dan laporan transaksi.",
+      id: "Platform restoran yang dibangun dengan Laravel (PHP) dan Blade. Pengunjung bisa memesan makanan lewat etalase online, sedangkan admin dan kasir mengelola menu, kategori, dan laporan transaksi lewat dashboard.",
       en: "Integrated restaurant platform developed with Laravel (PHP) and Blade templates. Combines an online food ordering catalog with an administrative cashier portal for menu, category, and sales transactions."
     },
     keyFeatures: {
       id: [
-        "Katalog menu makanan interaktif dengan filter kategori dan pencarian",
-        "Keranjang belanja dan sistem checkout pesanan pelanggan",
-        "Panel admin CMS untuk update harga, diskon, dan foto hidangan",
-        "Laporan rekapitulasi penjualan harian restoran"
+        "Katalog menu dengan filter kategori dan pencarian",
+        "Keranjang dan checkout pesanan",
+        "Panel admin untuk mengubah harga, diskon, dan foto menu",
+        "Rekap penjualan harian restoran"
       ],
       en: [
         "Interactive food catalog with instant category filtering and search",
@@ -471,25 +475,25 @@ const PROJECTS_DATA = [
     tech: ["JavaScript (Vanilla)", "HTML5 Canvas", "CSS3", "Web Audio"],
     tags: ["Website", "JavaScript", "Canvas", "Gaming", "Frontend"],
     summary: {
-      id: "Portal kurasi game retro arcade berbasis browser dengan sound effect 8-bit dan papan leaderboard.",
-      en: "Browser-based retro arcade portal with nostalgic 8-bit sound design and local leaderboard scores."
+      id: "Kumpulan 14 mini game arcade klasik yang langsung bisa dimainkan di browser, dengan skor tertinggi yang tersimpan lokal.",
+      en: "A hub of 14 classic arcade mini games you can play right in the browser, with high scores saved locally."
     },
     description: {
-      id: "INSERTCOIN adalah portal permainan web arcade yang dibangun dengan JavaScript murni dan HTML5 Canvas tanpa framework eksternal. Menampilkan engine fisika sederhana, rendering grafis 60 FPS, efek suara chiptune, dan penyimpanan skor.",
-      en: "INSERTCOIN is a retro arcade web portal powered purely by vanilla JavaScript and HTML5 Canvas with zero external frameworks. Features physics loops, 60 FPS Canvas rendering, chiptune audio, and local high-score records."
+      id: "INSERTCOIN adalah hub game arcade retro berisi 14 mini game (Snake, 2048, Space Invaders, Minesweeper, dan lainnya) yang dibuat dengan HTML, Tailwind CSS, dan JavaScript murni tanpa framework. Tiap game punya kabinetnya sendiri dengan skor tertinggi yang disimpan di browser.",
+      en: "INSERTCOIN is a retro arcade hub with 14 mini games (Snake, 2048, Space Invaders, Minesweeper, and more) built with plain HTML, Tailwind CSS, and JavaScript, no framework. Each game gets its own cabinet, and high scores are saved in the browser."
     },
     keyFeatures: {
       id: [
-        "Mini-games arcade dibangun dengan vanilla JavaScript & HTML5 Canvas murni",
-        "Sistem penghitungan high-score dengan penyimpanan lokal",
-        "Desain antarmuka retro arcade dengan sound effects 8-bit",
-        "Dukungan input keyboard desktop dan kontrol layar sentuh mobile"
+        "14 mini game: Snake, 2048, Space Invaders, Breakout, Minesweeper, Connect Four, Memory Match, dan lainnya",
+        "Skor tertinggi tiap game, disimpan di browser",
+        "Tampilan arcade retro dengan font pixel",
+        "Kontrol keyboard di desktop, serta D-pad dan swipe di layar sentuh"
       ],
       en: [
-        "Arcade mini-games built with pure vanilla JS and Canvas rendering",
-        "High-score persistence system preserving user records",
-        "Retro arcade aesthetic complete with 8-bit chiptune sound effects",
-        "Responsive controls supporting desktop keyboard and mobile touch"
+        "14 mini games: Snake, 2048, Space Invaders, Breakout, Minesweeper, Connect Four, Memory Match, and more",
+        "A saved high score for each game, stored in the browser",
+        "Retro arcade look with a pixel font",
+        "Keyboard controls on desktop, plus a D-pad and swipe on touch screens"
       ]
     },
     github: "https://github.com/lioneljevoon12/Game-Hub",
@@ -512,15 +516,15 @@ const PROJECTS_DATA = [
       en: "Real-time weather forecast application with a Flutter mobile client and Laravel backend API."
     },
     description: {
-      id: "WeatherAPIPI memadukan aplikasi mobile Flutter (Dart) yang intuitif dengan backend Laravel (PHP) yang mengelola caching data cuaca dari OpenWeather API. Menampilkan prakiraan cuaca detail per jam, indeks atmosfer, dan deteksi lokasi otomatis.",
+      id: "WeatherAPIPI terdiri dari aplikasi mobile Flutter (Dart) dan backend Laravel (PHP) yang menyimpan cache data cuaca dari OpenWeather API. Aplikasi menampilkan prakiraan per jam, indeks atmosfer, dan lokasi yang terdeteksi otomatis.",
       en: "WeatherAPIPI pairs an intuitive Flutter (Dart) mobile app with a Laravel (PHP) backend service caching OpenWeather API responses. Displays hourly weather timelines, atmospheric indexes, and automatic GPS geolocation."
     },
     keyFeatures: {
       id: [
-        "Aplikasi mobile cross-platform dibangun dengan Flutter & Dart",
-        "Backend Laravel (PHP) untuk caching API dan manajemen konfigurasi",
-        "Prakiraan cuaca detail per jam dan proyeksi 7 hari ke depan",
-        "Metrik lengkap: kelembapan, tekanan udara, indeks UV, dan arah angin"
+        "Aplikasi mobile lintas platform dengan Flutter dan Dart",
+        "Backend Laravel (PHP) untuk cache API dan pengaturan konfigurasi",
+        "Prakiraan per jam dan proyeksi 7 hari ke depan",
+        "Data lengkap: kelembapan, tekanan udara, indeks UV, dan arah angin"
       ],
       en: [
         "Cross-platform mobile application built with Flutter & Dart",
@@ -545,25 +549,25 @@ const PROJECTS_DATA = [
     tech: ["Android (Kotlin)", "Python (Django Backend)", "SQLite", "REST API"],
     tags: ["Mobile", "Android", "Kotlin", "Python", "Django", "SQLite", "Productivity"],
     summary: {
-      id: "Aplikasi catatan native Android berbasis Kotlin dengan backend REST API Python Django.",
-      en: "Native Android note-taking application built with Kotlin and backed by a Python Django REST API."
+      id: "Aplikasi catatan Android native (Kotlin) dengan backend REST API Python Django.",
+      en: "Native Android note-taking app (Kotlin) with a Python Django REST API backend."
     },
     description: {
-      id: "IKnowNotes adalah aplikasi catatan yang menggabungkan aplikasi Android native berbasis Kotlin dengan backend REST API berbasis Python Django. Mendukung penyimpanan catatan offline-first dengan sinkronisasi basis data SQLite lokal.",
-      en: "IKnowNotes is a productivity application pairing a native Android client written in Kotlin with a Python Django REST API backend. Supports offline-first note-taking with local SQLite database synchronization."
+      id: "IKnowNotes adalah aplikasi catatan yang terdiri dari aplikasi Android native berbasis Kotlin dan backend REST API Python Django. Pengguna login dengan akun masing-masing, lalu mengelompokkan catatan ke dalam folder, menyematkan, mengarsipkan, atau membuangnya ke sampah.",
+      en: "IKnowNotes is a note-taking app made of a native Android app written in Kotlin and a Python Django REST API backend. Users sign in with their own accounts, then organize notes into folders, pin them, archive them, or move them to the trash."
     },
     keyFeatures: {
       id: [
-        "Aplikasi mobile native Android modern ditulis dengan bahasa Kotlin",
-        "Backend REST API ditenagai framework Python Django",
-        "Penyimpanan lokal SQLite berkecepatan tinggi tanpa hambatan koneksi",
-        "Pencarian teks lengkap instan dan pengelompokan catatan dengan label warna"
+        "Aplikasi Android native yang ditulis dengan Kotlin",
+        "Backend REST API Python Django dengan autentikasi token",
+        "Catatan berwarna dengan pencarian dan pengelompokan per folder",
+        "Sematkan, arsipkan, dan hapus catatan, serta bagikan lewat menu share"
       ],
       en: [
-        "Modern native Android mobile client written cleanly in Kotlin",
-        "REST API backend powered by the Python Django framework",
-        "High-performance local SQLite storage ensuring zero-latency launch",
-        "Instant full-text query search and color-coded note tag categorization"
+        "Native Android app written in Kotlin",
+        "Python Django REST API backend with token authentication",
+        "Color-coded notes with search and folder grouping",
+        "Pin, archive, and delete notes, and share them through the share menu"
       ]
     },
     github: "https://github.com/lioneljevoon12/IKnowNotes",
@@ -582,20 +586,20 @@ const PROJECTS_DATA = [
     tech: ["Godot Engine 4", "GDScript", "Android APK", "AudioStreamGenerator", "Computer Networking"],
     tags: ["Mobile", "Desktop", "Game", "Godot", "GDScript", "Simulation", "Puzzle", "Education", "Computer Networks", "SDGs"],
     summary: {
-      id: "Game edukasi interaktif 2D bertema jaringan komputer dengan visual cozy kawaii doodle, time-attack logic puzzle, dan simulasi jaringan.",
+      id: "Game edukasi 2D bertema jaringan komputer dengan visual kawaii yang cozy, puzzle logika berbatas waktu, dan simulasi jaringan.",
       en: "A 2D cozy kawaii doodle educational game simulating computer networking concepts through time-attack logic puzzles."
     },
     description: {
-      id: "PING! adalah game simulasi dan teka-teki logika 2D edukatif bertema jaringan komputer yang dikembangkan dengan Godot Engine 4.x (GDScript) untuk Android dan PC. Mengusung semangat SDGs Goal 4 (Pendidikan Berkualitas), game ini mentransformasi materi jaringan yang abstrak (pengkabelan UTP T568A/B, subnetting IPv4 CIDR, routing, hingga 7 OSI Layer & TCP 3-way handshake) menjadi gameplay interaktif yang estetik, hangat, dan ramah pemula lewat metode personifikasi data & perangkat.",
+      id: "PING! adalah game puzzle dan simulasi 2D bertema jaringan komputer, dibuat dengan Godot Engine 4 (GDScript) untuk Android dan PC. Game ini mendukung SDGs Goal 4 (Pendidikan Berkualitas): materi jaringan yang abstrak, seperti pengkabelan UTP T568A/B, subnetting IPv4 CIDR, routing, 7 lapisan OSI, dan TCP 3-way handshake, diubah jadi gameplay yang hangat dan ramah pemula, dengan perangkat jaringan yang digambarkan seperti karakter.",
       en: "PING! is an educational 2D simulation and logic puzzle game themed around computer networking, engineered with Godot Engine 4.x (GDScript) for Android and PC. Championing SDGs Goal 4 (Quality Education), it transforms complex networking concepts (UTP T568A/B cable crimping, IPv4 CIDR subnetting, dynamic routing, 7 OSI layers, and TCP 3-way handshakes) into warm, accessible, kawaii doodle gameplay with responsive device personifications."
     },
     keyFeatures: {
       id: [
-        "5 Stage Materi Jaringan: Mencakup Physical Layer (kabel Straight/Cross, pin RJ45 T568A/B), Addressing (IPv4 & ARP), Subnetting CIDR, Topologi (Star/Ring/Mesh), hingga Transport Layer & OSI 7 Layer",
-        "Eksplorasi Top-Down & Contextual Raycast: Kontrol teknisi via Virtual D-Pad / WASD dengan balon interaksi dinamis untuk membuka minigame pemecahan masalah perangkat",
-        "Time-Attack & Star Rating: Tantangan batas waktu dinamis dengan evaluasi 1-3 bintang serta sistem 3 HP tanpa efek frustrasi (animasi komikal karakter pusing)",
-        "In-Game Guidebook Interaktif: Buku panduan animasi halaman terpadu memuat standar TIA/EIA 568A/B, klasifikasi kelas IP, dan diagram arsitektur jaringan",
-        "Audio Synthesizer Prosedural: Engine audio real-time berbasis pure GDScript AudioStreamGenerator dipadukan arsitektur ekspor multiplatform (Android APK & Windows PC)"
+        "5 stage materi jaringan: Physical Layer (kabel Straight/Cross, pin RJ45 T568A/B), Addressing (IPv4 dan ARP), Subnetting CIDR, Topologi (Star/Ring/Mesh), sampai Transport Layer dan OSI 7 Layer",
+        "Eksplorasi top-down: teknisi digerakkan dengan D-pad virtual atau WASD, dan balon interaksi membuka minigame untuk memperbaiki perangkat",
+        "Tantangan berbatas waktu dengan rating 1 sampai 3 bintang dan 3 nyawa, tanpa efek gagal yang menyebalkan (karakter cuma pusing secara komikal)",
+        "Buku panduan di dalam game yang memuat standar TIA/EIA 568A/B, kelas alamat IP, dan diagram topologi jaringan",
+        "Audio sintesis prosedural yang dibuat langsung dengan AudioStreamGenerator di GDScript, dengan ekspor ke Android (APK) dan Windows"
       ],
       en: [
         "5-Stage Networking Content: Encompasses Physical Layer (Straight/Cross sorting, RJ45 crimping), Addressing (IPv4 & ARP), CIDR Subnetting, Topologies (Star/Ring/Mesh), and Transport/OSI 7 Layers",
@@ -621,20 +625,20 @@ const PROJECTS_DATA = [
     tech: ["Python", "PySide6 (Qt)", "Data Structures", "Algorithm Visualization", "OOP"],
     tags: ["Desktop & CLI", "Python", "PySide6", "Qt", "Data Structures", "Algorithms", "Visualization"],
     summary: {
-      id: "Aplikasi desktop PySide6 dengan 10 modul yang memvisualisasikan struktur data, algoritma pengurutan, pohon, antrean, rekursi, dan simulasi.",
+      id: "Aplikasi desktop PySide6 dengan 10 modul yang memvisualisasikan struktur data, algoritma sorting, pohon, antrean, rekursi, dan simulasi.",
       en: "PySide6 desktop app with 10 modules that visualize data structures, sorting algorithms, trees, queues, recursion, and simulations."
     },
     description: {
-      id: "IMStructified adalah aplikasi desktop berbasis Python dan PySide6 (Qt) dengan tema gelap yang menyatukan sepuluh modul interaktif: sorting suite, binary tree dan expression tree, lima simulasi antrean, rekursi dan backtracking, labirin DFS, linked list dengan kalkulator BigInteger, aplikasi catatan multi-struktur, Conway's Game of Life, serta hash map dan set. Setiap modul punya animasi langkah demi langkah dengan kontrol putar, langkah, ulang, dan kecepatan, dibangun di atas satu base visualizer dan router halaman QStackedWidget.",
+      id: "IMStructified adalah aplikasi desktop bertema gelap yang dibuat dengan Python dan PySide6 (Qt). Isinya sepuluh modul interaktif: sorting suite, binary tree dan expression tree, lima simulasi antrean, rekursi dan backtracking, labirin DFS, linked list dengan kalkulator BigInteger, aplikasi catatan multi-struktur, Conway's Game of Life, serta hash map dan set. Setiap modul punya animasi langkah demi langkah dengan kontrol putar, langkah, ulang, dan kecepatan. Semuanya dibangun di atas satu base visualizer dan router halaman QStackedWidget.",
       en: "IMStructified is a dark-themed desktop app built with Python and PySide6 (Qt) that brings together ten interactive modules: a sorting suite, binary and expression trees, five queue simulations, recursion and backtracking, a DFS maze solver, a linked list with a BigInteger calculator, a multi-structure note app, Conway's Game of Life, and hash maps and sets. Every module offers step-by-step animation with play, step, reset, and speed controls, built on a shared base visualizer and a QStackedWidget page router."
     },
     keyFeatures: {
       id: [
         "Sorting suite: merge sort, penghitung inversi, merge 3-way, binary search, dan sort klasik dengan animasi bar chart",
-        "Expression tree: ekspresi infix diubah menjadi pohon biner, dievaluasi, dan ditelusuri inorder, preorder, dan postorder",
+        "Expression tree: ekspresi infix diubah jadi pohon biner, dievaluasi, lalu ditelusuri secara inorder, preorder, dan postorder",
         "Lima simulasi antrean: printer spooler, hot potato, triase IGD, BFS graf 2D, dan runway bandara",
         "N-Queens, Knight's Tour (heuristik Warnsdorff), knapsack 0/1, dan penyelesai labirin 2D dengan stack DFS",
-        "Linked list dan kalkulator BigInteger, aplikasi catatan multi-linked-list, Game of Life, serta hash map dan set"
+        "Linked list dengan kalkulator BigInteger, aplikasi catatan multi-linked-list, Game of Life, serta hash map dan set"
       ],
       en: [
         "Sorting suite: merge sort, inversion counter, 3-way merge, binary search, and classic sorts with animated bar charts",
@@ -660,18 +664,18 @@ const PROJECTS_DATA = [
     tech: ["C#", ".NET (Windows Forms)", "SQL Server", "Crystal Reports"],
     tags: ["Desktop & CLI", "C#", ".NET", "SQL Server", "Desktop POS", "Business"],
     summary: {
-      id: "Software desktop kasir dan inventaris apotek terpadu dengan peringatan kedaluwarsa obat otomatis.",
+      id: "Aplikasi desktop kasir dan inventaris apotek dengan peringatan obat kedaluwarsa otomatis.",
       en: "Desktop pharmacy POS and inventory management suite with automated medicine expiration alerts."
     },
     description: {
-      id: "Aplikasi desktop native yang dibangun dengan C# dan framework .NET Windows Forms untuk mengelola operasional apotek harian. Memiliki fitur pencatatan batch obat, tanggal kedaluwarsa, resep dokter, transaksi kasir, serta integrasi SQL Server.",
+      id: "Aplikasi desktop native yang dibuat dengan C# dan .NET Windows Forms untuk operasional harian apotek. Fiturnya pencatatan batch obat, tanggal kedaluwarsa, resep dokter, transaksi kasir, dan integrasi SQL Server.",
       en: "Native Windows desktop software developed in C# and .NET Windows Forms to manage daily pharmacy retail operations. Encompasses batch tracking, expiration date warnings, doctor prescription management, cashier checkouts, and SQL Server integration."
     },
     keyFeatures: {
       id: [
-        "Dibangun secara native dengan C# dan framework .NET Windows Forms",
-        "Notifikasi obat yang mendekati tanggal kedaluwarsa (expired date alert)",
-        "Pencatatan obat resep vs obat bebas dengan kalkulasi racikan",
+        "Dibuat native dengan C# dan .NET Windows Forms",
+        "Peringatan untuk obat yang mendekati tanggal kedaluwarsa",
+        "Pencatatan obat resep dan obat bebas, termasuk kalkulasi racikan",
         "Cetak struk kasir dan faktur penjualan otomatis"
       ],
       en: [
@@ -697,20 +701,20 @@ const PROJECTS_DATA = [
     tech: ["Flutter (Dart)", "Riverpod", "SQLite (sqflite)", "Local Notifications", "fl_chart", "Clean Architecture"],
     tags: ["Mobile", "Flutter", "Dart", "Riverpod", "SQLite", "Offline-First", "Productivity"],
     summary: {
-      id: "Aplikasi mobile offline-first untuk menyimpan struk dan melacak masa garansi barang dengan pengingat otomatis.",
+      id: "Aplikasi mobile offline-first untuk menyimpan struk dan melacak masa garansi barang, dengan pengingat otomatis.",
       en: "Offline-first mobile app to store receipts and track product warranty periods with automatic expiry reminders."
     },
     description: {
-      id: "Warrantiq adalah brankas digital untuk struk belanja dan garansi barang yang berjalan sepenuhnya offline. Dibangun dengan Flutter (Dart) menggunakan arsitektur berlapis (domain, data, presentation), state management Riverpod, dan penyimpanan lokal SQLite. Pengguna dapat mencatat pembelian beserta lampiran foto struk, memantau sisa masa garansi, dan menerima notifikasi sebelum garansi berakhir.",
+      id: "Warrantiq adalah brankas digital untuk struk belanja dan garansi barang yang berjalan sepenuhnya offline. Dibuat dengan Flutter (Dart), arsitektur berlapis (domain, data, presentation), Riverpod untuk state management, dan SQLite sebagai penyimpanan lokal. Pengguna bisa mencatat pembelian beserta foto struk, memantau sisa masa garansi, dan mendapat notifikasi sebelum garansi habis.",
       en: "Warrantiq is a fully offline digital vault for purchase receipts and product warranties. Built with Flutter (Dart) on a layered architecture (domain, data, presentation), Riverpod state management, and local SQLite storage. Users log purchases with receipt photo attachments, monitor remaining warranty time, and get notified before a warranty expires."
     },
     keyFeatures: {
       id: [
-        "Pencatatan pembelian dengan kategori, lampiran foto/berkas struk, dan perhitungan masa garansi otomatis",
+        "Pencatatan pembelian dengan kategori, lampiran foto atau berkas struk, dan hitung masa garansi otomatis",
         "Dashboard ringkasan garansi, daftar garansi yang segera habis, dan grafik analitik pengeluaran",
-        "Notifikasi lokal pengingat sebelum garansi berakhir",
-        "Kunci aplikasi dengan PIN dan autentikasi biometrik, serta backup dan restore data",
-        "Dukungan dua bahasa (Indonesia dan Inggris)"
+        "Notifikasi lokal sebelum garansi berakhir",
+        "Kunci aplikasi dengan PIN dan biometrik, serta backup dan restore data",
+        "Dua bahasa (Indonesia dan Inggris)"
       ],
       en: [
         "Purchase logging with categories, photo/file receipt attachments, and automatic warranty-period calculation",
@@ -736,19 +740,19 @@ const PROJECTS_DATA = [
     tech: ["Python", "Pygame", "OOP", "Parallax Scrolling", "Particle System"],
     tags: ["Desktop & CLI", "Python", "Pygame", "Game Dev", "OOP", "Platformer"],
     summary: {
-      id: "Game platformer arcade 2D widescreen berbasis Python Pygame dengan 3 level, power-up, dan beragam musuh.",
+      id: "Game platformer arcade 2D widescreen dengan Python Pygame: 3 level, power-up, dan berbagai musuh.",
       en: "Widescreen 2D arcade platformer built with Python Pygame featuring 3 levels, power-ups, and a varied enemy roster."
     },
     description: {
-      id: "Hoppy Jumpers adalah game platformer arcade horizontal 1280x720 yang dibangun dengan Python dan Pygame menggunakan aset Kenney Jumper Pack. Kodenya disusun secara OOP ke dalam modul core (game, level manager, particles, score manager) dan entities (player, enemy, item, platform), lengkap dengan dokumentasi class diagram.",
+      id: "Hoppy Jumpers adalah game platformer arcade horizontal 1280x720 yang dibuat dengan Python dan Pygame, memakai aset Kenney Jumper Pack. Kodenya disusun secara OOP dalam modul core (game, level manager, particles, score manager) dan entities (player, enemy, item, platform), lengkap dengan dokumentasi class diagram.",
       en: "Hoppy Jumpers is a 1280x720 horizontal arcade platformer built with Python and Pygame using the Kenney Jumper Pack assets. The code is organised object-orientedly into core modules (game, level manager, particles, score manager) and entities (player, enemy, item, platform), documented with a class diagram."
     },
     keyFeatures: {
       id: [
         "3 level bertema (Grassland, Desert Dunes, Snow & Sky Peak) dengan menu pilih level",
-        "Kamera pelacak 2D dan latar parallax 4 lapis",
-        "Power-up: sayap double-jump, roket jetpack, perisai gelembung, wortel emas, dan nyawa ekstra",
-        "Beragam musuh dengan perilaku berbeda dan sistem partikel untuk ledakan, api, dan asap",
+        "Kamera 2D yang mengikuti pemain dan latar parallax 4 lapis",
+        "Power-up: sayap double-jump, roket jetpack, perisai gelembung, wortel emas, dan nyawa tambahan",
+        "Musuh dengan perilaku berbeda-beda, plus sistem partikel untuk ledakan, api, dan asap",
         "Arsitektur OOP modular dengan dokumentasi class diagram"
       ],
       en: [
@@ -779,16 +783,16 @@ const PROJECTS_DATA = [
       en: "Web-based expert system that splits a student's balance into primary, secondary, and tertiary needs, with a step-by-step explanation."
     },
     description: {
-      id: "Alokasi Uang adalah sistem pakar pembagi uang harian anak kos yang dikerjakan bersama tim. Pengguna mengisi saldo dan sisa hari sampai uang masuk lagi, lalu sistem menentukan profil pembagian ke tiga pos kebutuhan (primer, sekunder, tersier) beserta alasannya. Website dibangun dengan Laravel, Tailwind CSS, dan Chart.js, sedangkan mesin Naive Bayes dijalankan dengan Python dan menyimpan model serta riwayat di MySQL. Ambang kategori berasal dari survei anak kos, dan sebagian data latih sintetis diberi label jelas di halaman Model. Pendekatan forward chaining dan fuzzy Sugeno juga dieksplorasi dalam prototipe Python.",
+      id: "Alokasi Uang adalah sistem pakar pembagi uang harian anak kos yang dikerjakan bersama tim. Pengguna mengisi saldo dan sisa hari sampai uang masuk lagi, lalu sistem menentukan pembagiannya ke tiga pos kebutuhan (primer, sekunder, tersier) beserta alasannya. Websitenya memakai Laravel, Tailwind CSS, dan Chart.js, sedangkan mesin Naive Bayes-nya berjalan di Python dengan MySQL untuk model dan riwayat. Ambang kategori berasal dari survei anak kos, dan data latih sintetis diberi label jelas di halaman Model. Pendekatan forward chaining dan fuzzy Sugeno juga sempat dicoba lewat prototipe Python.",
       en: "Alokasi Uang is a team-built expert system that splits a boarding student's daily money. Users enter their balance and the days left until their next income, and the system picks an allocation profile across three need categories (primary, secondary, tertiary) together with the reasoning. The website is built with Laravel, Tailwind CSS, and Chart.js, while the Naive Bayes engine runs in Python with the model and history stored in MySQL. Category thresholds come from a survey of boarding students, and the synthetic part of the training data is clearly labelled on the Model page. Forward chaining and fuzzy Sugeno approaches were also explored in a Python prototype."
     },
     keyFeatures: {
       id: [
-        "Konsultasi cepat: isi saldo dan sisa hari (format seperti \"Rp 500.000\" diterima), hasil langsung disertai penjelasan",
+        "Konsultasi cepat: isi saldo dan sisa hari (format seperti \"Rp 500.000\" juga diterima), hasilnya langsung muncul beserta penjelasannya",
         "Mesin Naive Bayes yang menghitung peluang tiap profil pembagian dari data latih",
-        "Halaman Model yang transparan: aturan, ambang kategori, dan asal data latih (survei atau sintetis)",
-        "Riwayat konsultasi dengan statistik dan grafik, serta akun pengguna dengan login Google",
-        "Halaman admin dengan ringkasan data dan ekspor ke Excel"
+        "Halaman Model yang terbuka: aturan, ambang kategori, dan asal data latih (survei atau sintetis)",
+        "Riwayat konsultasi dengan statistik dan grafik, serta akun dengan login Google",
+        "Halaman admin berisi ringkasan data dan ekspor ke Excel"
       ],
       en: [
         "Quick consultation: enter balance and remaining days (inputs like \"Rp 500.000\" are accepted) and get the result with its explanation",
@@ -814,20 +818,20 @@ const PROJECTS_DATA = [
     tech: ["Kotlin", "Jetpack Compose", "Material 3", "Room (SQLite)", "Coroutines & Flow", "CameraX", "ML Kit"],
     tags: ["Mobile", "Android", "Kotlin", "Jetpack Compose", "Room", "MVVM", "Offline-First", "ML Kit"],
     summary: {
-      id: "Aplikasi resep masakan Indonesia offline-first untuk Android: masukkan bahan di kulkas, dapatkan resep yang bisa langsung dimasak.",
+      id: "Aplikasi resep masakan Indonesia offline untuk Android: masukkan bahan yang ada di kulkas, lalu lihat resep yang bisa langsung dimasak.",
       en: "Offline-first Indonesian recipe app for Android: enter what is in your fridge and get recipes you can cook right now."
     },
     description: {
-      id: "Masakin adalah aplikasi resep masakan Indonesia untuk Android yang berjalan sepenuhnya offline, tanpa akun dan tanpa backend. Pembedanya: pengguna memasukkan bahan yang ada di kulkas, lalu Masakin merekomendasikan resep yang bisa dimasak, diurutkan dari bahan yang paling lengkap. Dibangun dengan Kotlin native, Jetpack Compose dan Material 3, arsitektur MVVM dengan aliran data satu arah (Room, Repository, ViewModel, Composable), dan 40 resep dalam 4 kategori. Aplikasi tidak meminta izin internet, hanya getar dan kamera untuk fitur pindai bahan.",
+      id: "Masakin adalah aplikasi resep masakan Indonesia untuk Android yang jalan sepenuhnya offline, tanpa akun dan tanpa backend. Pembedanya: pengguna memasukkan bahan yang ada di kulkas, lalu Masakin merekomendasikan resep yang bisa dimasak, diurutkan dari bahan yang paling lengkap. Dibuat dengan Kotlin, Jetpack Compose, dan Material 3, dengan arsitektur MVVM (Room, Repository, ViewModel, Composable) dan 40 resep dalam 4 kategori. Aplikasi ini tidak meminta izin internet, hanya getar dan kamera untuk fitur pindai bahan.",
       en: "Masakin is an Indonesian recipe app for Android that runs fully offline, with no account and no backend. Its twist: users enter the ingredients in their fridge and Masakin recommends recipes they can cook, ranked by how complete the ingredients are. Built with native Kotlin, Jetpack Compose and Material 3, an MVVM architecture with unidirectional data flow (Room, Repository, ViewModel, Composable), and 40 recipes across 4 categories. The app asks for no internet permission, only vibration and the camera for the ingredient scan feature."
     },
     keyFeatures: {
       id: [
-        "Kulkas pintar: input bahan dengan autocomplete, resep cocok muncul dengan persentase kecocokan dan bisa disaring (siap masak, maksimal 1 atau 2 bahan kurang)",
-        "Detail resep dengan skala porsi 1-20 dan konversi satuan asli ke metrik (sdm, sdt, cup menjadi g atau ml)",
-        "Mode masak: satu langkah per layar, layar tetap menyala, hingga 5 timer paralel, tombol volume dan lambaian tangan di sensor jarak untuk pindah langkah",
-        "Daftar belanja yang menggabungkan bahan dari beberapa resep secara otomatis, plus saran pengganti bahan dan acak resep",
-        "Pindai bahan (eksperimental) dengan CameraX dan ML Kit yang berjalan offline, dan filter resep berdasarkan daerah, tingkat kesulitan, pedas, dan teknik masak"
+        "Kulkas pintar: input bahan dengan autocomplete, resep yang cocok tampil dengan persentase kecocokan dan bisa disaring (siap masak, kurang maksimal 1 atau 2 bahan)",
+        "Detail resep dengan skala porsi 1 sampai 20 dan konversi satuan ke metrik (sdm, sdt, cup menjadi g atau ml)",
+        "Mode masak: satu langkah per layar, layar tetap menyala, sampai 5 timer paralel, dan pindah langkah lewat tombol volume atau lambaian tangan di sensor jarak",
+        "Daftar belanja yang otomatis menggabungkan bahan dari beberapa resep, plus saran pengganti bahan dan acak resep",
+        "Pindai bahan (eksperimental) dengan CameraX dan ML Kit yang jalan offline, serta filter resep berdasarkan daerah, tingkat kesulitan, pedas, dan teknik masak"
       ],
       en: [
         "Smart fridge: ingredient input with autocomplete, matching recipes shown with a match percentage and filterable (ready to cook, at most 1 or 2 missing)",
@@ -853,20 +857,20 @@ const PROJECTS_DATA = [
     tech: ["Flutter (Dart)", "Riverpod", "Node.js (Express)", "Gemini AI", "React", "TypeScript"],
     tags: ["Mobile", "Flutter", "Node.js", "Express", "Gemini", "AI", "Sustainability", "SDGs"],
     summary: {
-      id: "Foto sampahmu, lalu AI menentukan kategorinya, cara membuangnya, ide daur ulang, dan perkiraan nilai rupiahnya.",
+      id: "Foto sampahmu, lalu AI menentukan kategorinya, cara membuangnya, ide daur ulang, dan perkiraan nilainya dalam rupiah.",
       en: "Snap your waste and AI tells you its category, how to dispose of it, upcycling ideas, and an estimated rupiah value."
     },
     description: {
-      id: "PilahIn membantu pengguna di Indonesia memilah sampah. Pengguna memotret sampah atau mengetik deskripsinya, lalu Gemini mengidentifikasi benda tersebut, menentukan kategorinya (organik, anorganik, B3, residu), dan memberi langkah membuang yang benar. Aplikasi Android dibangun dengan Flutter dan Riverpod, sedangkan seluruh logika AI (prompt, skema respons, validasi, dan harga) berada di server Node.js Express sehingga klien tidak memegang kunci API apa pun. Foto tidak disimpan: server hanya meneruskannya ke Gemini lalu membuangnya. Proyek ini mendukung SDG 11 dan 12.",
+      id: "PilahIn membantu orang Indonesia memilah sampah. Pengguna memotret sampah atau mengetik deskripsinya, lalu Gemini mengenali bendanya, menentukan kategorinya (organik, anorganik, B3, residu), dan memberi langkah membuangnya dengan benar. Aplikasi Android-nya dibuat dengan Flutter dan Riverpod, sedangkan seluruh logika AI (prompt, skema respons, validasi, dan harga) ada di server Node.js Express, jadi klien tidak memegang kunci API. Foto tidak disimpan: server hanya meneruskannya ke Gemini lalu membuangnya. Proyek ini mendukung SDG 11 dan 12.",
       en: "PilahIn helps people in Indonesia sort their waste. Users snap a photo or type a description, then Gemini identifies the item, decides its category (organic, inorganic, hazardous, residual), and gives correct disposal steps. The Android app is built with Flutter and Riverpod, while all AI logic (prompts, response schema, validation, and pricing) lives on a Node.js Express server so the client holds no API keys. Photos are never stored: the server only forwards them to Gemini and discards them. The project supports SDG 11 and 12."
     },
     keyFeatures: {
       id: [
         "Klasifikasi sampah dari foto atau teks ke organik, anorganik, B3, dan residu, lengkap dengan tingkat keyakinan dan langkah membuang",
-        "Baca kemasan: kode daur ulang resin dan bahan, plus ide kreasi dari barang bekas",
-        "Pertanyaan lanjutan satu putaran saat kondisi benda tidak terlihat di foto, misalnya botol masih berisi atau kosong",
-        "Perkiraan nilai rupiah per kg dari harga bank sampah per kota beserta sumbernya",
-        "Audit isi tong sampah: satu foto kantong menghasilkan daftar benda dan penanda yang salah tempat, dengan peringatan khusus limbah B3",
+        "Baca kemasan: kode daur ulang resin dan jenis bahan, plus ide kreasi dari barang bekas",
+        "Satu pertanyaan lanjutan kalau kondisi benda tidak terlihat di foto, misalnya botol masih berisi atau sudah kosong",
+        "Perkiraan nilai per kg dalam rupiah dari harga bank sampah di tiap kota, lengkap dengan sumbernya",
+        "Audit isi tong sampah: satu foto kantong menghasilkan daftar benda dan penanda benda yang salah tempat, dengan peringatan khusus limbah B3",
         "Riwayat lokal dengan streak dan statistik per kategori; foto tidak pernah disimpan"
       ],
       en: [

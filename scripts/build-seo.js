@@ -96,7 +96,7 @@ const expItems = [
       ? e.items.map((s) => `<li><strong>${esc(ID(s.title))}</strong> (${esc(ID(s.period))}). ${esc(ID(s.desc) || '')}</li>`)
       : [`<li><strong>${esc(ID(e.role))}</strong>, ${esc(ID(e.organization) || '')} (${esc(ID(e.period))}). ${esc(ID(e.description) || join(ID(e.bullets)))}</li>`]
   ),
-  ...EXPERIENCE.education.map((e) => `<li><strong>${esc(e.institution)}</strong> — ${esc(ID(e.major))} (${esc(ID(e.period))})${e.gpa ? ', IPK ' + esc(e.gpa) : ''}. ${esc(ID(e.description) || '')}</li>`),
+  ...EXPERIENCE.education.map((e) => `<li><strong>${esc(e.institution)}</strong> — ${esc(ID(e.major))} (${esc(ID(e.period))})${e.gpa ? ', IPK ' + esc(ID(e.gpa)) : ''}. ${esc(ID(e.description) || '')}</li>`),
 ];
 writePage('experience.html', 'NOSCRIPT', `  <noscript>
     <section class="max-w-6xl mx-auto px-5 lg:px-8 pt-32 pb-8">
