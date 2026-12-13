@@ -1,6 +1,6 @@
 /**
  * Centralized Projects Data for Lionel Jevon's Portfolio
- * 23 Projects across Web, Mobile, and Desktop & CLI
+ * 22 Projects across Web, Mobile, and Desktop & CLI
  * Verified directly against GitHub repositories & actual source code.
  */
 
@@ -607,7 +607,7 @@ const PROJECTS_DATA = [
     },
     github: "https://github.com/lioneljevoon12/PING-",
     demo: null,
-    image: "assets/img/portfolio/portfolio-12.webp"
+    image: "assets/img/portfolio/ping.webp"
   },
   {
     id: "imstructified",
@@ -684,43 +684,6 @@ const PROJECTS_DATA = [
     github: "https://github.com/lioneljevoon12/Project-Personal/tree/main/C%23/Apotek%20Desktop",
     demo: null,
     image: "assets/img/portfolio/portfolio-4.webp"
-  },
-  {
-    id: "spaces-war",
-    title: "Spaces War — Retro Arcade Space Shooter",
-    category: "desktop",
-    categoryLabel: { id: "Game Desktop", en: "Desktop Game" },
-    context: "personal",
-    contextLabel: { id: "Game Development", en: "Game Development" },
-    award: null,
-    status: null,
-    tech: ["Python", "Pygame", "OOP", "Game Loop"],
-    tags: ["Desktop & CLI", "Python", "Pygame", "Game Dev", "OOP"],
-    summary: {
-      id: "Game tembak-menembak antariksa retro berbasis Python Pygame dengan gelombang musuh adaptif.",
-      en: "Retro space shooter arcade desktop game crafted in Python Pygame with adaptive enemy waves."
-    },
-    description: {
-      id: "Game arcade 2D klasik yang dibangun menggunakan Python dan library Pygame. Mengimplementasikan game loop berkecepatan 60 FPS, collision detection presisi antarpeluru dan musuh, animasi partikel ledakan, sound effect 16-bit, dan sistem upgrade senjata.",
-      en: "Classic 2D space shooter arcade game built with Python and Pygame. Implements a 60 FPS game loop, precise collision detection between projectiles and alien squadrons, particle explosions, 16-bit audio, and upgradable weapon power-ups."
-    },
-    keyFeatures: {
-      id: [
-        "Game loop modular dibangun dengan Python & Pygame",
-        "Collision detection presisi antarpeluru dan armada musuh",
-        "Power-up senjata: triple shot, laser beam, dan shield energi",
-        "Sistem pergerakan gelombang musuh yang dinamis dan scoreboard skor"
-      ],
-      en: [
-        "Modular game loop architecture built with Python & Pygame",
-        "Pixel-perfect collision checks between shots and enemy formations",
-        "Tiered weapon power-ups: spread shot, plasma beam, and protective shields",
-        "Dynamic enemy wave algorithms and persistent local high-score tracking"
-      ]
-    },
-    github: "https://github.com/lioneljevoon12/Project-Personal/tree/main/Python/Space%20War",
-    demo: null,
-    image: "assets/img/portfolio/portfolio-10.webp"
   },
   {
     id: "warrantiq",
