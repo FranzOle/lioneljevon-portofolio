@@ -1,6 +1,6 @@
 /**
  * Centralized Projects Data for Lionel Jevon's Portfolio
- * 22 Projects across Web, Mobile, and Desktop & CLI
+ * 23 Projects across Web, Mobile, and Desktop & CLI
  * Verified directly against GitHub repositories & actual source code.
  */
 
@@ -840,6 +840,47 @@ const PROJECTS_DATA = [
     github: "https://github.com/lioneljevoon12/Masakin",
     demo: null,
     image: "assets/img/portfolio/masakin.webp"
+  },
+  {
+    id: "pilahin",
+    title: "PilahIn — AI Waste Sorting Assistant",
+    category: "mobile",
+    categoryLabel: { id: "Aplikasi Mobile", en: "Mobile Application" },
+    context: "personal",
+    contextLabel: { id: "AI & Keberlanjutan", en: "AI & Sustainability" },
+    award: null,
+    status: null,
+    tech: ["Flutter (Dart)", "Riverpod", "Node.js (Express)", "Gemini AI", "React", "TypeScript"],
+    tags: ["Mobile", "Flutter", "Node.js", "Express", "Gemini", "AI", "Sustainability", "SDGs"],
+    summary: {
+      id: "Foto sampahmu, lalu AI menentukan kategorinya, cara membuangnya, ide daur ulang, dan perkiraan nilai rupiahnya.",
+      en: "Snap your waste and AI tells you its category, how to dispose of it, upcycling ideas, and an estimated rupiah value."
+    },
+    description: {
+      id: "PilahIn membantu pengguna di Indonesia memilah sampah. Pengguna memotret sampah atau mengetik deskripsinya, lalu Gemini mengidentifikasi benda tersebut, menentukan kategorinya (organik, anorganik, B3, residu), dan memberi langkah membuang yang benar. Aplikasi Android dibangun dengan Flutter dan Riverpod, sedangkan seluruh logika AI (prompt, skema respons, validasi, dan harga) berada di server Node.js Express sehingga klien tidak memegang kunci API apa pun. Foto tidak disimpan: server hanya meneruskannya ke Gemini lalu membuangnya. Proyek ini mendukung SDG 11 dan 12.",
+      en: "PilahIn helps people in Indonesia sort their waste. Users snap a photo or type a description, then Gemini identifies the item, decides its category (organic, inorganic, hazardous, residual), and gives correct disposal steps. The Android app is built with Flutter and Riverpod, while all AI logic (prompts, response schema, validation, and pricing) lives on a Node.js Express server so the client holds no API keys. Photos are never stored: the server only forwards them to Gemini and discards them. The project supports SDG 11 and 12."
+    },
+    keyFeatures: {
+      id: [
+        "Klasifikasi sampah dari foto atau teks ke organik, anorganik, B3, dan residu, lengkap dengan tingkat keyakinan dan langkah membuang",
+        "Baca kemasan: kode daur ulang resin dan bahan, plus ide kreasi dari barang bekas",
+        "Pertanyaan lanjutan satu putaran saat kondisi benda tidak terlihat di foto, misalnya botol masih berisi atau kosong",
+        "Perkiraan nilai rupiah per kg dari harga bank sampah per kota beserta sumbernya",
+        "Audit isi tong sampah: satu foto kantong menghasilkan daftar benda dan penanda yang salah tempat, dengan peringatan khusus limbah B3",
+        "Riwayat lokal dengan streak dan statistik per kategori; foto tidak pernah disimpan"
+      ],
+      en: [
+        "Waste classification from a photo or text into organic, inorganic, hazardous, and residual, with a confidence level and disposal steps",
+        "Packaging reader: resin recycling code and material, plus upcycling ideas from used items",
+        "One-round follow-up question when an item's condition is not visible, such as a bottle still holding liquid",
+        "Estimated rupiah value per kg from per-city waste bank prices, with sources",
+        "Bin audit: one photo of a bag yields a list of items and flags the misplaced ones, with a dedicated hazardous-waste warning",
+        "Local history with streaks and per-category stats; photos are never stored"
+      ]
+    },
+    github: "https://github.com/lioneljevoon12/PilahIn",
+    demo: null,
+    image: "assets/img/portfolio/pilahin.webp"
   }
 ];
 
